@@ -1,13 +1,16 @@
-# Minimalist portfolio
-A fully minimalist portfolio
+# Portfolio — Hedi Calabrese
 
-# Motivation
-I simply wanted to update my portfolio, to get something simple to show some of my divesified pesonnal projects.
+Site personnel bilingue (français / anglais) : projets perso et ce qu'ils m'ont appris, travail actuel autour de l'IA dans le BTP, compétences, articles et vidéos.
 
-# Setup
-Simply click on this link to access portfolio : https://hedical.github.io/Portfolio-minimalist/index.html
+En ligne : https://hedical.github.io/Portfolio-minimalist/
 
-# Technology used
-- Used components from Bootsrap
-- Used jQuery, fontAwesome, Google fonts library
-- HTML5, CSS3
+## Contenu
+
+| Chemin | Rôle |
+|---|---|
+| `index.html`, `style.css`, `app.js` | Page d'accueil. Les projets, la frise et les compétences sont des données dans `app.js`. |
+| `articles/` | Articles et récits, avec leur index, leur lecteur (`reader.css`, `reader.js`) et leurs illustrations SVG (`articles/img/`). |
+| `minute-bizz.html` | La série vidéo Minute Bizz (fichiers dans `assets/video/`). |
+| `assets/img/` | Visuels des premiers projets. |
+
+Site statique, sans étape de build : GitHub Pages sert directement la branche `master`.
