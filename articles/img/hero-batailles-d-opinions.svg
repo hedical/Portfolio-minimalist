@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" role="img" aria-label="Une balance : d'un côté une bulle d'opinion, légère, de l'autre un graphique de données, qui pèse plus lourd">
+  <rect width="1200" height="600" fill="#fbeedb"/>
+  <rect y="500" width="1200" height="100" fill="#f3d9ad"/>
+  <!-- stand -->
+  <path d="M560 500 h80 l-20 -20 h-40z" fill="#1b1512"/>
+  <rect x="592" y="150" width="16" height="335" fill="#1b1512"/>
+  <circle cx="600" cy="150" r="18" fill="#ff4a1c"/>
+  <!-- beam tilted towards data (right side lower) -->
+  <g transform="rotate(10 600 150)">
+    <rect x="300" y="144" width="600" height="12" rx="6" fill="#1b1512"/>
+    <path d="M320 150 L250 300 M320 150 L390 300" stroke="#1b1512" stroke-width="3"/>
+    <path d="M880 150 L810 300 M880 150 L950 300" stroke="#1b1512" stroke-width="3"/>
+  </g>
+  <!-- left pan (up): speech bubble -->
+  <path d="M244 245 h150 q10 0 6 8 q-30 22 -81 22 q-51 0 -81 -22 q-4 -8 6 -8z" fill="#1b1512"/>
+  <path d="M250 150 h130 a20 20 0 0 1 20 20 v40 a20 20 0 0 1 -20 20 h-80 l-24 22 v-22 h-26 a20 20 0 0 1 -20 -20 v-40 a20 20 0 0 1 20 -20z" fill="#ffffff" stroke="#1b1512" stroke-width="4"/>
+  <g fill="#d8b37c"><circle cx="280" cy="190" r="8"/><circle cx="315" cy="190" r="8"/><circle cx="350" cy="190" r="8"/></g>
+  <!-- right pan (down): data chart -->
+  <path d="M803 446 h150 q10 0 6 8 q-30 22 -81 22 q-51 0 -81 -22 q-4 -8 6 -8z" fill="#1b1512"/>
+  <g>
+    <rect x="812" y="300" width="132" height="146" fill="#ffffff" stroke="#1b1512" stroke-width="4"/>
+    <rect x="830" y="390" width="22" height="46" fill="#4a7a8c"/>
+    <rect x="862" y="360" width="22" height="76" fill="#4a7a8c"/>
+    <rect x="894" y="320" width="22" height="116" fill="#ff4a1c"/>
+  </g>
+</svg>

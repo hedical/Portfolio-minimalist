@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" role="img" aria-label="Une table de réunion vue de dessus : quatre personnes penchées sur une feuille de papier où se dessine un schéma, l'ordinateur reste fermé">
+  <rect width="1200" height="600" fill="#2a201a"/>
+  <!-- table -->
+  <rect x="190" y="110" width="820" height="380" rx="40" fill="#d8b37c"/>
+  <rect x="190" y="110" width="820" height="380" rx="40" fill="none" stroke="#b8925c" stroke-width="8"/>
+  <!-- four people around the table, seen from above -->
+  <g fill="#1b1512">
+    <ellipse cx="420" cy="80" rx="70" ry="40"/><circle cx="420" cy="80" r="28" fill="#3a2b22"/>
+    <ellipse cx="780" cy="80" rx="70" ry="40"/><circle cx="780" cy="80" r="28" fill="#3a2b22"/>
+    <ellipse cx="420" cy="520" rx="70" ry="40"/><circle cx="420" cy="520" r="28" fill="#3a2b22"/>
+    <ellipse cx="780" cy="520" rx="70" ry="40"/><circle cx="780" cy="520" r="28" fill="#3a2b22"/>
+  </g>
+  <!-- closed laptop pushed aside -->
+  <rect x="250" y="160" width="150" height="100" rx="8" fill="#3a2b22" transform="rotate(-8 325 210)"/>
+  <!-- the sheet with a sketch -->
+  <rect x="470" y="170" width="260" height="260" fill="#fbeedb" transform="rotate(4 600 300)"/>
+  <g transform="rotate(4 600 300)" fill="none" stroke="#ff4a1c" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="500" y="200" width="70" height="44" rx="6"/>
+    <rect x="630" y="200" width="70" height="44" rx="6"/>
+    <rect x="565" y="320" width="70" height="44" rx="6"/>
+    <path d="M570 222 h58"/><path d="M620 214 l10 8 l-10 8"/>
+    <path d="M535 246 q0 50 30 96"/><path d="M665 246 q0 50 -30 96"/>
+    <circle cx="600" cy="400" r="12"/>
+  </g>
+  <!-- hands and pens reaching to the sheet -->
+  <g stroke="#1b1512" stroke-width="16" stroke-linecap="round"><path d="M440 110 L520 190"/><path d="M780 490 L700 410"/></g>
+  <path d="M520 190 l30 30" stroke="#ff4a1c" stroke-width="6" stroke-linecap="round"/>
+  <path d="M700 410 l-26 -26" stroke="#1b1512" stroke-width="6" stroke-linecap="round"/>
+  <!-- a cup and a phone face down -->
+  <circle cx="900" cy="200" r="30" fill="#fbeedb"/><circle cx="900" cy="200" r="20" fill="#5a3a24"/>
+  <rect x="860" y="360" width="60" height="100" rx="10" fill="#1b1512" transform="rotate(12 890 410)"/>
+</svg>

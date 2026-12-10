@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" role="img" aria-label="Un message sur un réseau interne : un court texte, une vidéo et un PDF joints, beaucoup de vues et de réactions">
+  <rect width="1200" height="600" fill="#f3d9ad"/>
+  <rect x="330" y="30" width="540" height="540" rx="20" fill="#ffffff" stroke="#1b1512" stroke-width="4"/>
+  <circle cx="390" cy="90" r="28" fill="#1b1512"/>
+  <g fill="#d8b37c"><rect x="432" y="72" width="200" height="14" rx="7"/><rect x="432" y="96" width="120" height="10" rx="5"/></g>
+  <g fill="#cbbda5"><rect x="362" y="140" width="476" height="12" rx="6"/><rect x="362" y="164" width="440" height="12" rx="6"/><rect x="362" y="188" width="300" height="12" rx="6"/></g>
+  <!-- video thumbnail -->
+  <rect x="362" y="220" width="476" height="200" rx="8" fill="#4a7a8c"/>
+  <circle cx="600" cy="320" r="40" fill="#ffffff" opacity=".9"/><path d="M588 298 l36 22 l-36 22z" fill="#ff4a1c"/>
+  <!-- pdf -->
+  <rect x="362" y="436" width="180" height="40" rx="6" fill="#fbeedb" stroke="#d8b37c" stroke-width="3"/><rect x="374" y="446" width="26" height="20" rx="3" fill="#ff4a1c"/><rect x="410" y="452" width="110" height="10" rx="5" fill="#d8b37c"/>
+  <!-- reactions and views -->
+  <path d="M362 510 H838" stroke="#eadfcd" stroke-width="2"/>
+  <g fill="#ff4a1c"><path d="M378 540 q-14 -14 0 -22 q8 -4 12 4 q4 -8 12 -4 q14 8 0 22 l-12 10z"/></g>
+  <g fill="#cbbda5"><rect x="420" y="530" width="120" height="12" rx="6"/></g>
+  <!-- eye: seen by many -->
+  <path d="M700 536 q40 -30 80 0 q-40 30 -80 0z" fill="none" stroke="#1b1512" stroke-width="4"/><circle cx="740" cy="536" r="9" fill="#1b1512"/>
+  <rect x="790" y="530" width="40" height="12" rx="6" fill="#1b1512"/>
+</svg>

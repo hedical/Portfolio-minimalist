@@ -1,373 +1,269 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="fr" data-l="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel=" stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css"
-        integrity="sha384-9aIt2nRpC12Uk9gS9baDl411NQApFmC26EwAOH8WgZl5MYYxFfc+NcPb1dKGj7Sk" crossorigin="anonymous">
-    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.1/css/all.css"
-        integrity="sha384-50oBUHEmvpQ+1lW4y57PTFmhCaXp0ML5d60M1M7uH2+nqUivzIebhndOJK28anvf" crossorigin="anonymous" />
-    <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;500&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="./style.css">
-
-
-    <title>Hedi Calabrese</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hedi Calabrese</title>
+<meta name="claude:search" content="Portfolio personnel bilingue français-anglais d'un bâtisseur de produits IA. Une frise 2019-2026 montre quatorze projets perso, puis un registre détaille pour chacun ce qu'il a appris, pourquoi il a échoué et ce qu'il pourrait devenir. Un schéma du terrain aux outils métier présente le travail actuel et ses projets. Une section reprend les vidéos, articles et premiers projets web. Page blanche et noire avec un accent vermillon, titres condensés.">
+<meta name="description" content="Hedi Calabrese : faire passer l'IA du prototype à l'outil du quotidien. 14 projets perso, 70 € de chiffre d'affaires, zéro regret.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Sofia+Sans+Condensed:wght@800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-    <!-- NAVBAR -->
-    <a name="top-html"></a>
-    <nav class="navbar sticky-top navbar-expand-lg navbar-light">
 
-        <h1 id="logo" class="navbar-brand ml-3 mt-3 text-light">
-            <a class="text-light" href="#top-html">/ /< </a>
-        </h1>
-        <ul class="navbar-nav ml-auto">
-            <li class="text-light m-2"><a class="text-light" href=" #projects">Projects</a></li>
-        </ul>
-        </div>
-
-    </nav>
-
-    <!-- ANIMATION LOADER -->
-    <div class=" animation">
-        <div class="sk-chase">
-            <div class="sk-chase-dot"></div>
-            <div class="sk-chase-dot"></div>
-            <div class="sk-chase-dot"></div>
-            <div class="sk-chase-dot"></div>
-            <div class="sk-chase-dot"></div>
-            <div class="sk-chase-dot"></div>
-        </div>
+<nav>
+  <div class="wrap">
+    <a class="logo" href="#top">H<b>C</b></a>
+    <div class="links">
+      <a href="#today"><span class="fr">Aujourd'hui</span><span class="en">Today</span></a>
+      <a href="#projects"><span class="fr">Projets</span><span class="en">Projects</span></a>
+      <a href="#formats">Formats</a>
+      <a href="#lessons"><span class="fr">Leçons</span><span class="en">Lessons</span></a>
+      <a href="#origins"><span class="fr">Débuts</span><span class="en">Early work</span></a>
+      <a href="articles/index.html">Articles</a>
+      <a href="#path"><span class="fr">Parcours</span><span class="en">Background</span></a>
     </div>
+    <button class="lang" id="lang" type="button" aria-label="Switch to English / Passer en français"><span class="fr">EN</span><span class="en">FR</span></button>
+  </div>
+</nav>
 
-    <!-- SOCIAL ICONS -->
-    <aside class="social m-3 mr-3 col-1" style="position:fixed;bottom:5px;margin:0;">
-        <li>
-            <a href="https://github.com/hedical" target="_blank">
-                <i class="ml-3 fab fa-github" aria-hidden="true"></i>
-            </a>
-        </li>
+<header class="band hero" id="top">
+  <div class="wrap">
+    <h1 class="name">Hedi Calabrese</h1>
+    <p class="role">
+      <span class="fr">Je fais passer l'IA du prototype à l'outil du quotidien : au travail dans le BTP, et le week-end sur mes projets perso.</span>
+      <span class="en">I take AI from prototype to everyday tool: at work in the construction industry, and at weekends on my own projects.</span>
+    </p>
+    <div class="figs">
+      <div><span class="big" id="n-proj">14</span><span class="fr">projets perso depuis 2019</span><span class="en">side projects since 2019</span></div>
+      <div><span class="big acc">70 €</span><span class="fr">de chiffre d'affaires cumulé</span><span class="en">total revenue</span></div>
+      <div><span class="big">1</span><span class="fr">seul projet a vendu</span><span class="en">project ever sold anything</span></div>
+      <div><span class="big" id="n-fmt">9</span><span class="fr">formats de données apprivoisés</span><span class="en">data formats tamed</span></div>
+    </div>
+    <div class="frise" id="frise" aria-label="Frise des projets 2019-2026"></div>
+    <div class="legend">
+      <span><i class="live"></i><span class="fr">Toujours sur l'établi</span><span class="en">Still on the workbench</span></span>
+      <span><i></i><span class="fr">Raté, avec une leçon</span><span class="en">Failed, with a lesson</span></span>
+      <span><i class="paused"></i><span class="fr">Mis en pause</span><span class="en">Paused</span></span>    </div>
+  </div>
+</header>
 
-        <li>
-            <a href="https://www.linkedin.com/in/h%C3%A9di-calabrese/" target="_blank">
-                <i class="ml-3 fab fa-linkedin square" aria-hidden="true"></i>
-            </a>
-        </li>
-        <li>
-            <a href="https://medium.com/@calabrese.hedi" target="_blank">
-                <i class="ml-3 fab fa-medium" aria-hidden="true"></i>
-            </a>
-        </li>
-        <li>
-            <a href="./assets/CV_HC_2020.pdf" target="_blank">
-                <i class="ml-3 fab fa fa-file" aria-hidden="true"></i>
-            </a>
-        </li>
+<section class="band today" id="today">
+  <div class="wrap">
+    <h2><span class="fr">Aujourd'hui : l'IA dans le travail de tous les jours</span><span class="en">Today: AI in everyday work</span></h2>
+    <p class="lede">
+      <span class="fr">Dans un groupe français de contrôle technique, de coordination sécurité et de conseil immobilier, je conduis le passage des expérimentations IA à des outils que les équipes utilisent chaque jour.</span>
+      <span class="en">At a French group specialising in construction inspection, site safety coordination and real-estate consulting, I lead the move from AI experiments to tools teams use every day.</span>
+    </p>
+    <figure class="schema" aria-label="Schéma : des documents du terrain aux outils métier, en passant par l'assistant">
+      <div class="lane">
+        <b><span class="fr">Ce qui arrive du terrain</span><span class="en">What comes in from the field</span></b>
+        <span><span class="fr">Plans</span><span class="en">Drawings</span></span>
+        <span><span class="fr">Cahiers des charges</span><span class="en">Specifications</span></span>
+        <span><span class="fr">Normes et guides</span><span class="en">Standards and guides</span></span>
+        <span><span class="fr">Études thermiques</span><span class="en">Thermal studies</span></span>
+        <span><span class="fr">Mails et demandes</span><span class="en">Emails and requests</span></span>
+        <span><span class="fr">Photos de visite</span><span class="en">Site-visit photos</span></span>
+        <span><span class="fr">Appels d'offres</span><span class="en">Tenders</span></span>
+      </div>
+      <div class="arrow" aria-hidden="true"></div>
+      <div class="core">
+        <b><span class="fr">L'assistant</span><span class="en">The assistant</span></b>
+        <span><span class="fr">Skills métier</span><span class="en">Domain skills</span></span>
+        <span><span class="fr">Mémoire des affaires</span><span class="en">Project memory</span></span>
+        <span><span class="fr">Agents</span><span class="en">Agents</span></span>
+        <span><span class="fr">Connecteurs MCP</span><span class="en">MCP connectors</span></span>
+        <i><span class="fr">Validation humaine avant toute écriture</span><span class="en">Human approval before anything is written</span></i>
+      </div>
+      <div class="arrow" aria-hidden="true"></div>
+      <div class="lane">
+        <b><span class="fr">Là où le travail se fait</span><span class="en">Where the work happens</span></b>
+        <span><span class="fr">Logiciels de contrôle</span><span class="en">Inspection software</span></span>
+        <span><span class="fr">Rapports et avis</span><span class="en">Reports and opinions</span></span>
+        <span><span class="fr">GED de chantier</span><span class="en">Site document system</span></span>
+        <span>CRM</span>
+        <span><span class="fr">Outils RH</span><span class="en">HR tools</span></span>
+        <span><span class="fr">Support interne</span><span class="en">Internal support</span></span>
+        <span><span class="fr">Tableaux de bord</span><span class="en">Dashboards</span></span>
+      </div>
+      <figcaption><span class="fr">En socle : gouvernance des accès, mesure du gain net et formation des équipes.</span><span class="en">Underneath: access governance, net-gain measurement and team training.</span></figcaption>
+    </figure>
 
+    <h3 class="sub"><span class="fr">Les projets que je porte</span><span class="en">The projects I lead</span></h3>
+    <article class="vision">
+      <figure>
+        <svg viewBox="0 0 400 260" role="img" aria-label="Plan fictif annoté : pièces, équipements et réseau de ventilation détectés, une non-conformité signalée">
+          <g class="det">
+            <rect x="300" y="34" width="62" height="58"/><rect x="334" y="118" width="38" height="54"/><rect x="262" y="190" width="26" height="34"/><rect x="40" y="150" width="120" height="26"/>
+          </g>
+          <g class="net">
+            <path d="M48 214 L48 196 L200 196 L200 44"/><path d="M244 124 L200 124"/><path d="M282 200 L282 186 L232 186 L232 124"/>
+          </g>
+          <g class="vent"><rect x="42" y="208" width="12" height="12"/><rect x="238" y="118" width="12" height="12"/><rect x="276" y="194" width="12" height="12"/></g>
+          <rect class="vmc" x="186" y="30" width="28" height="18" rx="2"/>
+          <circle class="bad" cx="270" cy="145" r="34"/>
+          <path class="bad-x" d="M262 137 L278 153 M278 137 L262 153"/>
+          <g class="walls">
+            <rect x="20" y="20" width="360" height="220"/>
+            <path d="M220 20 V150 M220 180 V240 M20 130 H150 M180 130 H220 M220 110 H300 M330 110 H380 M220 180 H240 M270 180 H380 M300 180 V240"/>
+          </g>
+          <g class="rooms">
+            <text x="120" y="80"><tspan class="fr">Séjour</tspan><tspan class="en">Living</tspan></text>
+            <text x="120" y="226"><tspan class="fr">Cuisine</tspan><tspan class="en">Kitchen</tspan></text>
+            <text x="258" y="70"><tspan class="fr">Chambre</tspan><tspan class="en">Bedroom</tspan></text>
+            <text x="340" y="218"><tspan class="fr">Entrée</tspan><tspan class="en">Hall</tspan></text>
+            <text x="166" y="44" class="small">VMC</text>
+          </g>
+        </svg>
+        <figcaption>
+          <span><i class="k-det"></i><span class="fr">Pièces et équipements détectés</span><span class="en">Detected rooms and fixtures</span></span>
+          <span><i class="k-net"></i><span class="fr">Réseau de ventilation vérifié</span><span class="en">Ventilation network checked</span></span>
+          <span><i class="k-bad"></i><span class="fr">Non-conformité : espace de rotation</span><span class="en">Non-compliance: turning space</span></span>
+          <span class="fic"><span class="fr">Plan fictif, pour illustrer.</span><span class="en">Fictional plan, for illustration.</span></span>
+        </figcaption>
+      </figure>
+      <div>
+        <span class="role"><span class="fr">Je pilote</span><span class="en">I run it</span></span>
+        <h4><span class="fr">Un moteur de vision par ordinateur qui lit les plans</span><span class="en">A computer-vision engine that reads drawings</span></h4>
+        <p><span class="fr">Détecter pièces, équipements et réseaux sur des plans d'architecte, puis vérifier des règles : accessibilité des logements, présence des bouches d'extraction, continuité du réseau de ventilation. Le résultat : un tableau des non-conformités et un plan interactif où chaque contrôle se localise d'un clic.</span><span class="en">Detecting rooms, fixtures and networks on architectural drawings, then checking rules: accessibility of dwellings, presence of extract vents, continuity of the ventilation network. The output: a table of non-compliances and an interactive drawing where every check is located in one click.</span></p>
+        <p><span class="fr">Les règles s'écrivent en langage naturel ; un agent choisit parmi des outils génériques (mesurer une distance, vérifier une présence dans une pièce) et leurs paramètres. Je fixe les priorités avec les développeurs et pilote les bancs d'essai : plans annotés, modèles de vision généralistes contre modèles spécialisés, coût par plan.</span><span class="en">Rules are written in plain language; an agent picks from generic tools (measure a distance, check that an object is in a room) and sets their parameters. I set priorities with the developers and run the benchmarks: annotated drawings, general vision-language models versus specialised models, cost per drawing.</span></p>
+        <div class="tags"><span><span class="fr">Vision par ordinateur</span><span class="en">Computer vision</span></span><span><span class="fr">Détection d'objets</span><span class="en">Object detection</span></span><span>Bounding boxes</span><span>VLM</span><span><span class="fr">Jeux de données annotés</span><span class="en">Annotated datasets</span></span><span>Benchmarks</span><span><span class="fr">Accessibilité PMR</span><span class="en">Accessibility</span></span></div>
+      </div>
+    </article>
+    <div class="pro" id="pro"></div>
 
-    </aside>
+    <h3 class="sub"><span class="fr">Compétences développées au poste</span><span class="en">Skills built on the job</span></h3>
+    <div class="cols" id="proskills"></div>
+    <small><span class="fr">Projets décrits sans nom de client, d'outil interne ni donnée chiffrée de l'entreprise.</span><span class="en">Projects are described without client names, internal tool names or company figures.</span></small>
+  </div>
+</section>
 
-    <main class="ml-5">
-        <!-- PRESENTATION OF MYSELF -->
-        <section class="ml-5 mr-5 mt-5 presentation col-10 content-center">
-            <h5 class="text-light">Hi, I'm </h5>
-            <h1 class="name text-light">Hedi Calabrese </h1>
-            <h2 class="css-gl191r fadeup-enter-done" style="transition-delay: 300ms;"">I'm a Full stack developer student at <a
-                        href=" https://extension.berkeley.edu/" target="_blank"> UC Berkeley.</a></h2>
-            <li>
-                <span class="badge badge-pill text-dark">Bootstrap</span>
-                <span class="badge badge-pill text-dark">Materialize</span>
-                <span class="badge badge-pill text-dark">JavaScript</span>
-                <span class="badge badge-pill text-dark">jQuery</span>
-                <span class="badge badge-pill text-dark">Mysql</span>
-                <span class="badge badge-pill text-dark">MongoDB</span>
-                <span class="badge badge-pill text-dark">Mongoose</span>
-                <span class="badge badge-pill text-dark">Node js</span>
-                <span class="badge badge-pill text-dark">HTML 5</span>
-                <span class="badge badge-pill text-dark">CSS</span>
+<section class="band" id="projects">
+  <div class="wrap">
+    <h2><span class="fr"><span class="nproj">16</span> projets perso, surtout ceux qui ont raté</span><span class="en"><span class="nproj">16</span> side projects, mostly the ones that failed</span></h2>
+    <p class="lede">
+      <span class="fr">Pendant des années, j'ai tenu une liste d'idées. Depuis 2023, c'est une liste de prototypes : une idée le vendredi soir devient une application le dimanche, testée la semaine suivante par des proches. Pour chacun : ce que j'en ai appris, pourquoi ça n'a pas marché, et ce qu'il pourrait devenir.</span>
+      <span class="en">For years I kept a list of ideas. Since 2023 it has been a list of prototypes: a Friday-night idea becomes a usable app by Sunday, tested the next week by friends and family. For each one: what I learned, why it didn't work, and what it could become.</span>
+    </p>
+    <div class="filters" id="filters" role="group" aria-label="Filtrer les projets"></div>
+    <div id="ledger"></div>
+  </div>
+</section>
 
-            </li>
-            </h2>
-            <h4 class="mt-2">I am also working as a Business Analyst for an <a class="text-light"
-                    href="https://www.bouygues.com/en/" target="_blank">AEC company based in Europe.</a></h4>
+<section class="band formats" id="formats">
+  <div class="wrap">
+    <h2><span class="fr">Ce que ces projets m'ont vraiment appris : faire traiter n'importe quel format par l'IA</span><span class="en">What these projects really taught me: getting AI to handle any data format</span></h2>
+    <p class="lede"><span class="fr">Relue par type de données, la liste raconte autre chose : chaque projet m'a forcé à apprivoiser un nouveau format. C'est ce qui me permet d'évaluer en quelques minutes ce qui est faisable, à quel coût et avec quelles limites.</span><span class="en">Read by data type, the list tells another story: each project forced me to tame a new format. That is what lets me judge in minutes what is feasible, at what cost and with which limits.</span></p>
+    <div class="fmt" id="fmt"></div>
+  </div>
+</section>
 
-            <li>
-                <span class="badge badge-pill badge-light text-dark">Strategy</span>
-                <span class="badge badge-pill badge-light text-dark">Analyst</span>
-                <span class="badge badge-pill badge-light text-dark">AEC technologies</span>
-                <span class="badge badge-pill badge-light text-dark">3D concrete printing</span>
-                <span class="badge badge-pill badge-light text-dark">Construction Engineering</span>
-                <span class="badge badge-pill badge-light text-dark">Innovation</span>
-            </li>
-            <div class="social m-3" style="position:fixed;bottom:5px;margin:0;right: 5px;">
-                <li><i id="down" class="fas fa-chevron-circle-down" aria-hidden="true"></i></li>
-                <li><a href=#top-html><i id="up" class="fas fa-chevron-circle-up" aria-hidden="true"></i></a></li>
-            </div>
-        </section>
+<section class="band" id="skills">
+  <div class="wrap">
+    <h2><span class="fr">Compétences</span><span class="en">Skills</span></h2>
+    <div class="skills">
+      <div><h3><span class="fr">Métier du BTP</span><span class="en">Construction trade</span></h3><ul>
+        <li><span class="fr">Conduite de travaux</span><span class="en">Site management</span></li><li><span class="fr">Contrôle technique</span><span class="en">Building inspection</span></li><li><span class="fr">Coordination SPS</span><span class="en">Health and safety coordination</span></li><li><span class="fr">Assistance à maîtrise d'ouvrage</span><span class="en">Client-side project management</span></li><li><span class="fr">Diagnostics immobiliers</span><span class="en">Property diagnostics</span></li><li><span class="fr">Thermique et efficacité énergétique (RT 2005, RT 2012, BBC)</span><span class="en">Thermal and energy efficiency (French RT 2005, RT 2012, low-energy buildings)</span></li><li><span class="fr">Construction durable et quartiers durables</span><span class="en">Sustainable building and neighbourhoods</span></li><li><span class="fr">BIM management en exploitation</span><span class="en">BIM management in operations</span></li><li><span class="fr">Plans, métrés, CCTP, DPE</span><span class="en">Drawings, quantity take-off, specifications, energy ratings</span></li></ul></div>
+      <div><h3><span class="fr">Stratégie et innovation</span><span class="en">Strategy and innovation</span></h3><ul>
+        <li>Open innovation</li><li><span class="fr">Sourcing de startups</span><span class="en">Startup sourcing</span></li><li><span class="fr">Partenariats stratégiques</span><span class="en">Strategic partnerships</span></li><li>Due diligence</li><li>POC, MVP</li><li><span class="fr">Conseil aux dirigeants</span><span class="en">Advising executives</span></li><li><span class="fr">Gouvernance IA</span><span class="en">AI governance</span></li><li><span class="fr">Management d'équipe technique</span><span class="en">Leading a tech team</span></li><li><span class="fr">Création d'entreprise</span><span class="en">Founding a company</span></li></ul></div>
+      <div><h3><span class="fr">IA appliquée</span><span class="en">Applied AI</span></h3><ul>
+        <li><span class="fr">Chaînes et workflows LLM</span><span class="en">LLM chains and workflows</span></li><li><span class="fr">Agents et orchestration</span><span class="en">Agents and orchestration</span></li><li><span class="fr">Serveurs MCP</span><span class="en">MCP servers</span></li><li><span class="fr">Bases vectorielles</span><span class="en">Vector databases</span></li><li>Prompt engineering</li><li><span class="fr">RAG : recherche dans des corpus documentaires</span><span class="en">RAG over document corpora</span></li><li><span class="fr">Recherche web et deep research</span><span class="en">Web search and deep research</span></li><li><span class="fr">Vision par ordinateur</span><span class="en">Computer vision</span></li><li>OCR, VLM, bounding boxes</li><li><span class="fr">Vidéo temps réel</span><span class="en">Real-time video</span></li><li><span class="fr">Voix dans le navigateur</span><span class="en">In-browser voice</span></li><li>BERT, NER</li><li><span class="fr">Génération d'images et de musique</span><span class="en">Image and music generation</span></li><li><span class="fr">Maîtrise du coût en tokens</span><span class="en">Token cost control</span></li></ul></div>
+      <div><h3><span class="fr">Construire</span><span class="en">Building</span></h3><ul>
+        <li>JavaScript, TypeScript</li><li>React, Next.js</li><li>Node.js, Express</li><li>Python</li><li>API REST</li><li><span class="fr">Parsing de PDF</span><span class="en">PDF parsing</span></li><li><span class="fr">Nettoyage de données</span><span class="en">Data cleaning</span></li><li>Supabase, MySQL, MongoDB</li><li>Vercel</li><li>n8n</li><li>OpenRouter</li><li>Stripe</li><li>Bubble</li><li>Arduino</li></ul></div>
+    </div>
+    <p class="langs"><b><span class="fr">Langues</span><span class="en">Languages</span></b> <span class="fr">Français (langue maternelle) · anglais (courant) · espagnol (notions)</span><span class="en">French (native) · English (fluent) · Spanish (basic)</span></p>
+  </div>
+</section>
 
+<section class="band formats" id="lessons">
+  <div class="wrap">
+    <h2><span class="fr">Ce que ces 70 € m'ont rapporté</span><span class="en">What that €70 actually bought me</span></h2>
+    <div class="lessons">
+      <div><h3><span class="fr">Une compétence transverse, pas une ligne de CV</span><span class="en">A cross-cutting skill, not a CV line</span></h3>
+        <p><span class="fr">Aucune formation ne confronte à de vrais utilisateurs qui n'ont aucune envie d'utiliser votre produit.</span><span class="en">No course puts you in front of real users who have no wish to use your product.</span></p></div>
+      <div><h3><span class="fr">La technologie n'est jamais le sujet</span><span class="en">Technology is never the point</span></h3>
+        <p><span class="fr">Aucun projet n'a échoué parce que « l'IA ne savait pas faire ». La bonne question : qui va l'utiliser demain matin, et pourquoi ?</span><span class="en">No project failed because “AI couldn't do it”. The right question: who will use it tomorrow morning, and why?</span></p></div>
+      <div><h3><span class="fr">Le mur, c'est presque toujours le marketing</span><span class="en">The wall is almost always marketing</span></h3>
+        <p><span class="fr">Construire est devenu facile. Faire connaître, convaincre et fidéliser reste aussi difficile qu'avant.</span><span class="en">Building has become easy. Getting known, convincing and keeping users is as hard as ever.</span></p></div>
+      <div><h3><span class="fr">L'échec est devenu bon marché</span><span class="en">Failure has become cheap</span></h3>
+        <p><span class="fr">Quand un prototype coûte un week-end, rater n'est plus un drame, c'est une information. Chaque projet raté a rendu le suivant plus rapide.</span><span class="en">When a prototype costs a weekend, failing is no drama, it's information. Each failure made the next project faster.</span></p></div>
+    </div>
+  </div>
+</section>
 
+<section class="band" id="origins">
+  <div class="wrap">
+    <h2><span class="fr">Avant l'IA : vidéos, articles et premiers projets</span><span class="en">Before AI: videos, articles and early projects</span></h2>
+    <p class="lede"><span class="fr">De 2018 à 2020, la même envie sous d'autres formes : expliquer la transformation du BTP en vidéo, écrire sur l'entreprise, dessiner des espaces, puis apprendre à coder.</span><span class="en">From 2018 to 2020, the same drive in other forms: explaining the construction industry's transformation on video, writing about companies, designing spaces, then learning to code.</span></p>
 
-        <!-- PROJECT AND EXPERIENCE SECTION -->
-        <section class="projects ml-5 col-11">
-            <a name="projects"></a>
-            <h1 class="text-light">Projects</h1>
+    <article class="feature">
+      <a href="minute-bizz.html"><img src="assets/img/minuteBizz.jpg" alt="Minute Bizz" loading="lazy" width="1200" height="640"></a>
+      <div>
+        <h3><a href="minute-bizz.html">Minute Bizz</a> <small>2018</small></h3>
+        <p><span class="fr">Une série de vidéos courtes, en français, pour expliquer comment des acteurs purement numériques pourraient bousculer le BTP. Le défi : trouver chaque fois un exemple célèbre qui fait comprendre l'idée en un instant.</span><span class="en">A series of short videos, in French, explaining how purely digital players could disrupt the construction industry. The challenge: finding a famous example each time that makes the idea click instantly.</span></p>
+        <div class="tags"><span>DaVinci Resolve</span><span>Audacity</span><span><span class="fr">Écriture</span><span class="en">Scriptwriting</span></span><span><span class="fr">En français</span><span class="en">In French</span></span></div>
+        <p class="more"><a href="minute-bizz.html"><span class="fr">Voir les 5 épisodes</span><span class="en">Watch the 5 episodes</span> →</a></p>
+      </div>
+    </article>
 
-            <!-- ARCHITECTURE PROJECTS -->
-            <article class="m-2">
-                <h2 class="mt-5">Architecture</h2>
+    <article class="feature">
+      <a class="mosaic" href="articles/index.html" aria-label="Articles">
+        <img src="articles/img/hero-papier-sur-le-bureau.svg" alt="" loading="lazy">
+        <img src="articles/img/hero-papier-et-digital.svg" alt="" loading="lazy">
+        <img src="articles/img/hero-collaboration-par-la-pensee.svg" alt="" loading="lazy">
+        <img src="articles/img/hero-real-time-data-capture.svg" alt="" loading="lazy">
+        <img src="articles/img/hero-transformation-digitale-morte.svg" alt="" loading="lazy">
+        <img src="articles/img/hero-batailles-d-opinions.svg" alt="" loading="lazy">
+        <img src="articles/img/hero-livraison-de-donnees.svg" alt="" loading="lazy">
+        <img src="articles/img/hero-search-and-deploy.svg" alt="" loading="lazy">
+      </a>
+      <div>
+        <h3><span class="fr">Articles sur l'entreprise</span><span class="en">Articles on how companies work</span> <small id="n-art">17</small></h3>
+        <p><span class="fr">Mettre au clair mon expérience sur des sujets de stratégie de grands groupes, des plus généraux (comment communiquer dans une grande entreprise) aux plus précis (définir une stratégie de captation de données sur un chantier).</span><span class="en">Putting my experience into words on strategy topics for large companies, from the general (how to communicate in a big organisation) to the very specific (defining a data-capture strategy on a construction site).</span></p>
+        <div class="tags"><span>Notion</span><span><span class="fr">En français</span><span class="en">In French</span></span></div>
+        <p class="more"><a href="articles/index.html"><span class="fr">Lire les articles</span><span class="en">Read the articles</span> →</a></p>
+      </div>
+    </article>
+    <div class="shelfarts" id="articles"></div>
 
-                <div class="display row mr-5">
-                    <img class="card-img col-lg-5 col-md-12 ml-2 mt-2 mb-2" src="./assets/images/aptFenelon.png"
-                        style="height: 250px;" alt="card image cap">
-                    <div class="text col-lg-6 col-md-12 mt-2 mb-2">
-                        <h4 class="css-gl191r fadeup-enter-done" style="transition-delay: 300ms;"">From Design to <a
-                            href=""> Virtual Reality.</a></h4>
-                        <ul class=" p-0 mt-2">
-                            <li>
-                                <span class="badge badge-pill text-dark">VR</span>
-                                <span class="badge badge-pill text-dark">Sketchup</span>
-                                <span class="badge badge-pill text-dark">Twinmotion</span>
-                                <span class="badge badge-pill text-dark">Twilight Render</span>
-                            </li>
-                            </ul>
-                            <h6 class="text-light">Create a full design from an old hair cut saloon, to get a
-                                60m2
-                                appartement in Le Havre (France). After rendering multiple views, the 3D
-                                textured model
-                                was virtually accessible using Sketchup viewer for VR, using an Acer Mixed
-                                Reality
-                                Headset.</h6>
-                    </div>
+    <h3 class="sub"><span class="fr">Développement web et autres projets, 2020</span><span class="en">Web development and other projects, 2020</span></h3>
+    <div class="shelf" id="shelf"></div>
+  </div>
+</section>
 
+<section class="band formats" id="path">
+  <div class="wrap">
+    <h2><span class="fr">Parcours</span><span class="en">Background</span></h2>
+    <div class="path">
+      <div class="row"><span><span class="fr">Depuis 2023</span><span class="en">Since 2023</span></span><p><b><span class="fr">Directeur stratégie et implémentation IA</span><span class="en">Head of AI strategy and implementation</span></b><span class="fr"> dans un groupe français de contrôle technique, de coordination SPS, de diagnostic et de conseil immobilier, rattaché à la présidence. Direction du produit IA du groupe, intégration de l'IA dans les outils métier, adoption sur le terrain, pilotage et gouvernance, encadrement de l'équipe technique.</span><span class="en"> at a French group specialising in building inspection, safety coordination, diagnostics and real-estate consulting, reporting to the chairman. Leading the group's AI product, embedding AI in business tools, field adoption, steering and governance, managing the technical team.</span></p></div>
+      <div class="row"><span>2021 – 2023</span><p><b><span class="fr">Fondateur et CEO</span><span class="en">Founder and CEO</span></b><span class="fr"> d'une start-up SaaS de lecture automatique de plans PDF (métrés, CCTP, DPE), avec du RAG et des LLM pour fiabiliser l'IA dans les processus métier.</span><span class="en"> of a SaaS start-up that reads PDF construction drawings automatically (quantities, specifications, energy ratings), using RAG and LLMs to make AI reliable in business processes.</span></p></div>
+      <div class="row"><span>2018 – 2021</span><p><b><span class="fr">Analyste construction et infrastructures routières, à San Francisco</span><span class="en">Construction and road tech analyst, in San Francisco</span></b><span class="fr"> pour un grand groupe européen de construction : conseil aux dirigeants sur de nouveaux marchés, partenariats dans la Silicon Valley, repérage des ruptures technologiques.</span><span class="en"> for a major European construction group: advising executives on new markets, partnerships in Silicon Valley, spotting technological disruption.</span></p></div>
+      <div class="row"><span>2014 – 2018</span><p><b><span class="fr">Responsable open innovation</span><span class="en">Open innovation manager</span></b><span class="fr"> dans un grand groupe de construction : sourcing de startups et d'investisseurs, montage de partenariats, pilotage de POC et d'un projet numérique de diffusion d'informations sur les chantiers.</span><span class="en"> at a major construction group: sourcing start-ups and investors, building partnerships, running POCs and a digital project to share information on construction sites.</span></p></div>
+      <div class="row"><span>2011 – 2014</span><p><b><span class="fr">Chef de projet construction durable</span><span class="en">Sustainable construction project manager</span></b><span class="fr"> : développement d'une offre de bâtiments basse consommation, BIM management en exploitation, assistance à maîtrise d'ouvrage.</span><span class="en">: developing a low-energy building offer, BIM management in operations, client-side project management.</span></p></div>
+      <div class="row"><span>2009 – 2010</span><p><b><span class="fr">Assistant expertise technique</span><span class="en">Technical expertise assistant</span></b><span class="fr"> dans le secteur de l'énergie : programme de formation interne (RT 2012, BBC, solaire et gaz), diagnostics thermiques.</span><span class="en"> in the energy sector: internal training programme (French thermal regulations, low-energy buildings, solar and gas), thermal diagnostics.</span></p></div>
+      <div class="row"><span>2009</span><p><b><span class="fr">Conducteur de travaux, en stage</span><span class="en">Site manager, internship</span></b><span class="fr"> : travaux de second œuvre dans un hôpital.</span><span class="en">: finishing works in a hospital.</span></p></div>
+      <div class="row"><span><span class="fr">Formation</span><span class="en">Education</span></span><p><span class="fr">Conducteur de travaux (ESTP, 2009) · licence efficacité énergétique (UVSQ, 2010) · master 1 écologie territoriale (UVSQ, 2011) · master 2 quartiers durables (ENSA Versailles et UVSQ, 2012) · bootcamp développeur full-stack (UC Berkeley Extension, 2020).</span><span class="en">Site management (ESTP, 2009) · bachelor's in energy efficiency (UVSQ, 2010) · master's year 1 in territorial ecology (UVSQ, 2011) · master's in sustainable neighbourhoods (ENSA Versailles and UVSQ, 2012) · full-stack developer bootcamp (UC Berkeley Extension, 2020).</span></p></div>
+    </div>
+  </div>
+</section>
 
-            </article>
-            <!-- WEB DEVELOPMENT PROJECTS -->
-            <article class="m-2">
-                <h2 class="mt-5">Web development</h2>
-                <div class="display row mr-5">
-                    <img class="card-img col-lg-5 col-md-12 ml-2 mt-2 mb-2" src="./assets/images/weather2.png"
-                        style="height: auto;" alt="card image cap">
-                    <div class="text col-lg-6 col-md-12 mt-2 mb-2"">
-                        <h4 class=" css-gl191r fadeup-enter-done" style="transition-delay: 300ms;"">Weather <a
-                            href=" https://hedical.github.io/WeatherApp/index.html" target="_blank"> Dashboard.</a>
-                        </h4>
-                        <a href="https://hedical.github.io/WeatherApp/index.html" target="_blank"><i class="fa fa-link"
-                                aria-hidden="true"></i></a>
-                        <a href="https://github.com/hedical/WeatherApp" target="_blank"><i class="fab fa-git-square"
-                                aria-hidden="true"></i></a>
-                        <ul class="p-0 mt-2">
-                            <li>
-                                <span class="badge badge-pill text-dark">Bootstrap</span>
-                                <span class="badge badge-pill text-dark">jQuery</span>
-                                <span class="badge badge-pill text-dark">APIs</span>
-                                <span class="badge badge-pill text-dark">HTML5</span>
-                                <span class="badge badge-pill text-dark">CSS</span>
-                            </li>
-                        </ul>
-                        <h6 class="text-light">Use of several web technologies to create a minimalist
-                            weather
-                            dashboard. Open Weather API and Unsplash API were used to generate data
-                            based on user
-                            input.</h6>
-                    </div>
-            </article>
-            <article class="m-2">
-                <div class="display row mr-5">
-                    <img class="card-img col-lg-5 col-md-12 ml-2 mt-2 mb-2" src="./assets/images/lulu.png"
-                        style="height: auto;" alt="card image cap">
-                    <div class="text col-lg-6 col-md-12 mt-2 mb-2"">
-                        <h4 class=" css-gl191r fadeup-enter-done" style="transition-delay: 300ms;"">Lulu's <a
-                                href=" https://hedical.github.io/Recipe-App/index.html"" target=" _blank"> Recipes.</a>
-                        </h4>
-                        <a href="https://hedical.github.io/Recipe-App/index.html" target="_blank"><i class="fa fa-link"
-                                aria-hidden="true"></i></a>
-                        <a href="https://github.com/hedical/Recipe-App" target="_blank"><i class="fab fa-git-square"
-                                aria-hidden="true"></i></a>
-                        <ul class="p-0 mt-2">
-                            <li>
-                                <span class="badge badge-pill text-dark">Bootstrap</span>
-                                <span class="badge badge-pill text-dark">jQuery</span>
-                                <span class="badge badge-pill text-dark">APIs</span>
-                                <span class="badge badge-pill text-dark">HTML5</span>
-                                <span class="badge badge-pill text-dark">CSS</span>
-                            </li>
-                        </ul>
-                        <h6 class="text-light">Project "Lulu's" began on May 4th, 2020 and was produced
-                            by Hedi,
-                            Mykhas, Napoleon, and Shree. The project is dedicated towards helping
-                            individuals
-                            search for, create, and store recipes all in one application.</h6>
-                    </div>
-            </article>
-            <article class="m-2">
-                <div class="display row mr-5">
-                    <img class="card-img col-lg-5 col-md-12 ml-2 mt-2 mb-2" src="./assets/images/stocktracker.png"
-                        style="height: auto;" alt="card image cap">
-                    <div class="text col-lg-6 col-md-12 mt-2 mb-2"">
-                        <h4 class=" css-gl191r fadeup-enter-done" style="transition-delay: 300ms;"">Stock <a
-                                href=" https://app-stocktracker.herokuapp.com/"" target=" _blank"> Tracker.</a>
-                        </h4>
-                        <a href="https://app-stocktracker.herokuapp.com/" target="_blank"><i class="fa fa-link"
-                                aria-hidden="true"></i></a>
-                        <a href="https://github.com/hedical/StockTracker" target="_blank"><i class="fab fa-git-square"
-                                aria-hidden="true"></i></a>
-                        <ul class="p-0 mt-2">
-                            <li>
-                                <span class="badge badge-pill text-dark">Materialize</span>
-                                <span class="badge badge-pill text-dark">jQuery</span>
-                                <span class="badge badge-pill text-dark">APIs</span>
-                                <span class="badge badge-pill text-dark">Node JS</span>
-                                <span class="badge badge-pill text-dark">Mysql</span>
-                                <span class="badge badge-pill text-dark">Express</span>
-                            </li>
-                        </ul>
-                        <h6 class="text-light">StockTracker is an online app that helps the user keep track of their
-                            favorite stocks. This app has been created in collaboration with Philip, Tracy and Steven
-                            with many technologies and modules and let users register and save their favorite stocks
-                            from one session to another.</h6>
-                    </div>
-            </article>
-            <article class="m-2">
-                <div class="display row mr-5">
-                    <img class="card-img col-lg-5 col-md-12 ml-2 mt-2 mb-2" src="./assets/images/employeeManagement.png"
-                        style="height: auto;" alt="card image cap">
-                    <div class="text col-lg-6 col-md-12 mt-2 mb-2"">
-                        <h4 class=" css-gl191r fadeup-enter-done" style="transition-delay: 300ms;"">Employee Management <a
-                                href=" https://github.com/hedical/Employee-Management-System"" target=" _blank">
-                        CLI.</a>
-                        </h4>
-                        <a href="https://github.com/hedical/Employee-Management-System" target="_blank"><i
-                                class="fab fa-git-square" aria-hidden="true"></i></a>
-                        <ul class="p-0 mt-2">
-                            <li>
-                                <span class="badge badge-pill text-dark">CLI</span>
-                                <span class="badge badge-pill text-dark">Sequelize</span>
-                                <span class="badge badge-pill text-dark">Inquirer</span>
-                                <span class="badge badge-pill text-dark">Node JS</span>
-                                <span class="badge badge-pill text-dark">Mysql</span>
-                            </li>
-                        </ul>
-                        <h6 class="text-light">The Employee Management CLI, is a command line tool designed to help you
-                            keep track of Human Ressources. Once the user start to use this tool, he is prompt with
-                            different kind of questions to manage roles, departements and employees.</h6>
-                    </div>
-            </article>
-            <article class="m-2">
-                <div class="display row mr-5">
-                    <img class="card-img col-lg-5 col-md-12 ml-2 mt-2 mb-2" src="./assets/images/ReadmeGen.png"
-                        style="height: auto;" alt="card image cap">
-                    <div class="text col-lg-6 col-md-12 mt-2 mb-2"">
-                        <h4 class=" css-gl191r fadeup-enter-done" style="transition-delay: 300ms;"">README <a
-                                href=" https://github.com/hedical/README-Generator"" target=" _blank">
-                        Generator.</a>
-                        </h4>
-                        <a href="hhttps://github.com/hedical/README-Generator target=" _blank"><i
-                                class="fab fa-git-square" aria-hidden="true"></i></a>
-                        <ul class="p-0 mt-2">
-                            <li>
-                                <span class="badge badge-pill text-dark">CLI</span>
-                                <span class="badge badge-pill text-dark">Node JS</span>
-                                <span class="badge badge-pill text-dark">Inquirer</span>
-                                <span class="badge badge-pill text-dark">Axios</span>
-                                <span class="badge badge-pill text-dark">Fuzzy</span>
-                            </li>
-                        </ul>
-                        <h6 class="text-light">This tool can be used to generate a readme using a CLI prompt interface.
-                            The user answer the questions asked and get back a markdown file. This tool also get the
-                            name of all your repos once you enter your github account name.</h6>
-                    </div>
-            </article>
-            <article class="m-2">
-                <div class="display row mr-5">
-                    <img class="card-img col-lg-5 col-md-12 ml-2 mt-2 mb-2" src="./assets/images/noteTaker.png"
-                        style="height: auto;" alt="card image cap">
-                    <div class="text col-lg-6 col-md-12 mt-2 mb-2"">
-                        <h4 class=" css-gl191r fadeup-enter-done" style="transition-delay: 300ms;"">Note <a
-                                href=" https://notes-taker-hw.herokuapp.com/"" target=" _blank">
-                        Taker.</a>
-                        </h4>
-                        <a href="https://notes-taker-hw.herokuapp.com/" target="_blank"><i class="fa fa-link"
-                                aria-hidden="true"></i></a>
-                        <a href="https://github.com/hedical/Note-Taker" target="_blank"><i class="fab fa-git-square"
-                                aria-hidden="true"></i></a>
-                        <ul class="p-0 mt-2">
-                            <li>
-                                <span class="badge badge-pill text-dark">JavaScript</span>
-                                <span class="badge badge-pill text-dark">Inquirer</span>
-                                <span class="badge badge-pill text-dark">Node JS</span>
-                                <span class="badge badge-pill text-dark">Express</span>
-                            </li>
-                        </ul>
-                        <h6 class="text-light">This app is a simple tool to take notes. The user can add, edit or delete
-                            a note (CRUD) and the information is stored in a JSON file. This app has been deployed fully
-                            deployed on Heroku and can be used by anyone.</h6>
-                    </div>
-            </article>
-            <!-- MEDIA PROJECTS  -->
-            <article class="m-2">
-                <h2 class="mt-5">Media</h2>
-                <div class="display row mr-5">
-                    <img class="card-img col-lg-5 col-md-12 ml-2 mt-2 mb-2" src="./assets/images/minuteBizz.png"
-                        style="height: auto;" alt="card image cap">
-                    <div class="text col-lg-6 col-md-12 mt-2 mb-2"">
-                        <h4 class=" css-gl191r fadeup-enter-done" style="transition-delay: 300ms;"">Minute <a
-                                href="" target=" _blank"> Bizz.</a></h4>
-                        <ul class="p-0 mt-2">
-                            <li>
-                                <span class="badge badge-pill text-dark">Da Vinci Resolve</span>
-                                <span class="badge badge-pill text-dark">Audacity</span>
-                                <span class="badge badge-pill text-dark">French</span>
-                            </li>
-                        </ul>
-                        <h6 class="text-light">Minute Bizz is a personal project launched in 2018(French
-                            only).
-                            The main objective is to explain how the AEC industry could be disrupted by
-                            pure
-                            digital players. It was important to find a way to give famous examples to
-                            help the
-                            viewer understand in less than 2 min.</h6>
-                    </div>
-            </article>
-            <article class="m-2 mb-5">
-                <div class="display row mr-5">
-                    <img class="card-img col-lg-5 col-md-12 ml-2 mt-2 mb-2" src="./assets/images/articles.png"
-                        style="height: auto;" alt="card image cap">
-                    <div class="text col-lg-6 col-md-12 mt-2 mb-2"">
-                        <h4 class=" css-gl191r fadeup-enter-done" style="transition-delay: 300ms;"">Articles about <a
-                            href="" target=" _blank"> Corporates.</a></h4>
-                        <ul class="p-0 mt-2">
-                            <li>
-                                <span class="badge badge-pill text-dark">Notion</span>
-                                <span class="badge badge-pill text-dark">French</span>
-                            </li>
-                        </ul>
-                        <h6 class="text-light">Trying to gather my mind and experience around specific
-                            strategic
-                            topics for big corporation. Some of those topics could be general such as,
-                            "How much is
-                            it important to communicate in a big company", but also really specific,
-                            such as : "How
-                            to define a data capture strategy on a construction site".</h6>
-                    </div>
-            </article>
+<section class="band close">
+  <div class="wrap">
+    <h2><span class="fr">Et vous, c'est quoi la première ligne de votre liste ?</span><span class="en">What's the first line on your list?</span></h2>
+    <div class="cta">
+      <a href="https://www.linkedin.com/in/h%C3%A9di-calabrese/">LinkedIn</a>
+      <a href="https://medium.com/@calabrese.hedi"><span class="fr">L'article complet sur Medium</span><span class="en">The full article on Medium</span></a>
+      <a href="https://github.com/hedical">GitHub</a>
+    </div>
+  </div>
+</section>
 
-            <!-- EXPERIENCE -->
-            <!-- <article class="experience mt-5 p-0 col-11">
-                <a name="experience"></a>
-                <h1 class="text-light">Experience</h1>
-            </article>
+<footer class="band">
+  <div class="wrap"><span>Hedi Calabrese, 2026</span><span><a href="https://github.com/hedical">GitHub</a> · <a href="https://www.linkedin.com/in/h%C3%A9di-calabrese/">LinkedIn</a> · <a href="https://medium.com/@calabrese.hedi">Medium</a></span></div>
+</footer>
 
-        </section> -->
-
-
-
-    </main>
-
+<script src="app.js"></script>
 </body>
-
-<script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
-<script src="./app.js"></script>
-
 </html>

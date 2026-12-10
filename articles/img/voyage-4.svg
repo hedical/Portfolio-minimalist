@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" role="img" aria-label="La nuit dans les ruelles de Vienne : maisons à arcades, fenêtres éclairées, un réverbère, deux silhouettes qui remontent la rue">
+  <rect width="1200" height="600" fill="#17110e"/>
+  <circle cx="1000" cy="110" r="44" fill="#f3e0bd"/>
+  <circle cx="1018" cy="100" r="40" fill="#17110e"/>
+  <g fill="#f3e0bd"><circle cx="160" cy="60" r="2"/><circle cx="420" cy="40" r="1.6"/><circle cx="700" cy="70" r="2"/><circle cx="860" cy="40" r="1.4"/></g>
+  <!-- houses -->
+  <path d="M0 140 H260 V600 H0Z" fill="#2c211b"/>
+  <path d="M260 200 H520 V600 H260Z" fill="#3a2b22"/>
+  <path d="M700 180 H960 V600 H700Z" fill="#3a2b22"/>
+  <path d="M960 230 H1200 V600 H960Z" fill="#2c211b"/>
+  <g fill="#f0b766"><rect x="50" y="200" width="44" height="60" rx="22"/><rect x="150" y="200" width="44" height="60" rx="22"/><rect x="310" y="260" width="40" height="54" rx="20"/><rect x="760" y="240" width="40" height="54" rx="20"/><rect x="860" y="240" width="40" height="54" rx="20" opacity=".35"/><rect x="1010" y="290" width="40" height="54" rx="20"/></g>
+  <g fill="#17110e"><path d="M40 600 V430 A60 60 0 0 1 160 430 V600Z"/><path d="M330 600 V450 A55 55 0 0 1 440 450 V600Z"/><path d="M760 600 V450 A55 55 0 0 1 870 450 V600Z"/><path d="M1020 600 V470 A50 50 0 0 1 1120 470 V600Z"/></g>
+  <!-- street lamp -->
+  <rect x="600" y="230" width="8" height="300" fill="#0f0b09"/>
+  <path d="M584 214 h40 l-8 26 h-24z" fill="#0f0b09"/>
+  <circle cx="604" cy="232" r="70" fill="#f0b766" opacity=".18"/>
+  <circle cx="604" cy="232" r="12" fill="#f8d79a"/>
+  <!-- cobbles -->
+  <path d="M0 540 Q600 500 1200 540 V600 H0Z" fill="#241a15"/>
+  <g fill="none" stroke="#3a2b22" stroke-width="3"><path d="M80 570 q30 -10 60 0"/><path d="M220 562 q30 -10 60 0"/><path d="M380 556 q30 -10 60 0"/><path d="M760 556 q30 -10 60 0"/><path d="M920 562 q30 -10 60 0"/><path d="M1060 570 q30 -10 60 0"/></g>
+  <!-- two walkers: mother with her straw hat, and her son -->
+  <g fill="#0b0807">
+    <circle cx="660" cy="458" r="11"/><path d="M648 472 h24 l6 52 h-36z"/><rect x="650" y="522" width="8" height="30"/><rect x="662" y="522" width="8" height="30"/>
+    <circle cx="700" cy="450" r="12"/><path d="M686 466 h28 l4 58 h-36z"/><rect x="689" y="522" width="9" height="32"/><rect x="703" y="522" width="9" height="32"/>
+  </g>
+  <ellipse cx="660" cy="448" rx="22" ry="5" fill="#e9c98a"/><path d="M650 448 q10 -14 20 0z" fill="#e9c98a"/><path d="M650 446 h20" stroke="#ff4a1c" stroke-width="3"/>
+</svg>

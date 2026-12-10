@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" role="img" aria-label="Un iceberg : la petite pointe visible représente le développement, l'immense partie immergée le déploiement">
+  <rect width="1200" height="200" fill="#fbeedb"/>
+  <circle cx="980" cy="90" r="46" fill="#ff4a1c"/>
+  <defs><linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a7a8c"/><stop offset="1" stop-color="#1e3a45"/></linearGradient></defs>
+  <rect y="200" width="1200" height="400" fill="url(#sea)"/>
+  <!-- tip above water: development -->
+  <path d="M520 200 L590 110 L620 140 L660 90 L700 200Z" fill="#fbeedb"/>
+  <path d="M590 110 L620 140 L600 200 H560Z" fill="#e9dcc6"/>
+  <!-- huge submerged part: deployment -->
+  <path d="M520 200 H700 L820 300 L860 420 L780 540 L600 580 L420 520 L360 400 L420 280Z" fill="#ff4a1c" opacity=".85"/>
+  <path d="M600 200 L700 200 L820 300 L860 420 L780 540 L640 570Z" fill="#c8502c" opacity=".6"/>
+  <!-- waterline sparkle -->
+  <g stroke="#fbeedb" stroke-width="3" opacity=".8"><path d="M120 214 h90"/><path d="M300 226 h60"/><path d="M880 216 h120"/><path d="M1040 232 h70"/></g>
+  <!-- a small boat looking only at the tip -->
+  <path d="M220 192 h110 l-18 22 h-74z" fill="#1b1512"/><rect x="270" y="140" width="5" height="52" fill="#1b1512"/><path d="M275 142 l40 40 h-40z" fill="#fbeedb"/>
+</svg>

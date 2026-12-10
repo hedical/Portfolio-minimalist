@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" role="img" aria-label="La vallée du Rhône au soleil couchant, Vienne et son théâtre antique sur la colline, une voiture sur la route au bord du fleuve">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbeedb"/><stop offset="1" stop-color="#f3d9ad"/></linearGradient>
+    <linearGradient id="riv" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3f6f80"/><stop offset="1" stop-color="#6d9aa6"/></linearGradient>
+  </defs>
+  <rect width="1200" height="600" fill="url(#sky)"/>
+  <circle cx="905" cy="190" r="78" fill="#ff4a1c"/>
+  <circle cx="905" cy="190" r="110" fill="#ff4a1c" opacity=".12"/>
+  <path d="M0 330 C140 250 260 270 380 230 C520 185 640 250 760 225 C900 196 1030 250 1200 210 V600 H0Z" fill="#ecd3a5"/>
+  <path d="M0 380 C120 330 210 300 330 292 C450 284 520 320 640 330 C780 342 860 300 1000 310 C1090 316 1150 300 1200 296 V600 H0Z" fill="#d8b37c"/>
+  <!-- the antique theatre cut into the hill -->
+  <g fill="none" stroke="#2a201a" stroke-width="5" stroke-linecap="round">
+    <path d="M250 352 A110 62 0 0 1 470 352"/>
+    <path d="M268 352 A92 50 0 0 1 452 352"/>
+    <path d="M286 352 A74 38 0 0 1 434 352"/>
+    <path d="M304 352 A56 27 0 0 1 416 352"/>
+  </g>
+  <rect x="316" y="350" width="88" height="10" fill="#2a201a"/>
+  <!-- roofs of Vienne -->
+  <g fill="#c8502c">
+    <path d="M520 352 l26 -22 l26 22z"/><path d="M560 356 l20 -17 l20 17z"/><path d="M596 352 l30 -24 l30 24z"/>
+    <path d="M650 358 l22 -18 l22 18z"/><path d="M690 352 l26 -20 l26 20z"/>
+  </g>
+  <g fill="#f8ead2"><rect x="524" y="352" width="44" height="22"/><rect x="562" y="356" width="36" height="20"/><rect x="600" y="352" width="52" height="24"/><rect x="654" y="358" width="36" height="18"/><rect x="694" y="352" width="44" height="22"/></g>
+  <rect x="630" y="300" width="10" height="56" fill="#f8ead2"/><path d="M627 302 l8 -22 l8 22z" fill="#c8502c"/>
+  <!-- road and car -->
+  <path d="M0 440 C260 400 520 402 760 420 C930 432 1060 428 1200 410" fill="none" stroke="#2a201a" stroke-width="14"/>
+  <path d="M0 440 C260 400 520 402 760 420 C930 432 1060 428 1200 410" fill="none" stroke="#f3d9ad" stroke-width="2" stroke-dasharray="18 22"/>
+  <g transform="translate(212 398)">
+    <rect x="0" y="6" width="74" height="22" rx="8" fill="#ff4a1c"/>
+    <path d="M14 7 l10 -14 h26 l12 14z" fill="#ff4a1c"/>
+    <path d="M22 6 l7 -10 h9 v10z M42 6 v-10 h8 l8 10z" fill="#fbeedb"/>
+    <circle cx="16" cy="29" r="8" fill="#2a201a"/><circle cx="58" cy="29" r="8" fill="#2a201a"/>
+  </g>
+  <!-- the river -->
+  <path d="M0 470 C300 440 600 452 860 470 C1000 480 1100 476 1200 466 V600 H0Z" fill="url(#riv)"/>
+  <g stroke="#fbeedb" stroke-width="3" stroke-linecap="round" opacity=".7">
+    <path d="M820 500 h90"/><path d="M860 522 h130"/><path d="M780 548 h60"/><path d="M930 560 h110"/><path d="M200 510 h70"/><path d="M420 535 h90"/>
+  </g>
+  <path d="M0 560 C220 540 380 570 600 566 C820 562 980 580 1200 560 V600 H0Z" fill="#2a201a"/>
+</svg>

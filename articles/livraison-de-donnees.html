@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="fr" data-l="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Livraison de données à pied d’œuvre</title>
+<meta name="claude:search" content="Article de blog en français : Livraison de données à pied d’œuvre. Page de lecture avec sommaire, temps de lecture, thème et articles liés, en noir et blanc avec un accent vermillon.">
+<meta name="description" content="Lors de mon dernier passage en France, j&#x27;ai pu présenter mes travaux à mes collègues du siège. Un moment très intéressant qui me permet de sortir de ma bulle, de challenger et…">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Sofia+Sans+Condensed:wght@800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="reader.css">
+</head>
+<body>
+<div class="progress" id="progress"></div>
+<nav>
+  <div class="wrap">
+    <a class="logo" href="../index.html">H<b>C</b></a>
+    <div class="links">
+      <a href="../index.html#today"><span class="fr">Aujourd'hui</span><span class="en">Today</span></a>
+      <a href="../index.html#projects"><span class="fr">Projets</span><span class="en">Projects</span></a>
+      <a href="index.html" aria-current="false">Articles</a>
+      <a href="../index.html#path"><span class="fr">Parcours</span><span class="en">Background</span></a>
+    </div>
+    <button class="lang" id="lang" type="button" aria-label="Switch to English / Passer en français"><span class="fr">EN</span><span class="en">FR</span></button>
+  </div>
+</nav>
+<header class="band ahead">
+  <div class="wrap">
+    <a class="back" href="index.html">← <span class="fr">Tous les articles</span><span class="en">All articles</span></a>
+    <a class="theme" href="index.html#chantier"><span class="fr">Construction et données</span><span class="en">Construction and data</span></a>
+    <h1>Livraison de données à pied d’œuvre</h1>
+    
+    <p class="meta"><span class="fr">juillet 2019</span><span class="en">July 2019</span> · <span class="fr">4 min de lecture</span><span class="en">4 min read</span> · <span class="tagrow"><span>data management</span><span>construction</span></span></p>
+    <p class="en note">This article is in French.</p>
+  </div>
+</header>
+<figure class="herofig"><img src="img/hero-livraison-de-donnees.svg" alt=""></figure>
+<main class="band reader">
+  <div class="wrap rgrid">
+    <article class="prose">
+<p class="lede"><b><span class="c-orange_bg">Lors de mon dernier passage en France, j'ai pu présenter mes travaux à mes collègues du siège. Un moment très intéressant qui me permet de sortir de ma bulle, de challenger et approfondir mes idées.</span></b></p>
+<p>Un de mes derniers RDV était avec Maxime, un ancien collègue à la tête bien faite. C'est toujours constructif de discuter avec Maxime, car il a souvent un point de vue différent du mien. Alors on commence par se présenter nos sujets du moment, et puis on se pose la question de comment on pourrait avancer ensemble sur un sujet. Je découvre son mindmapping de l'écosystème des startups de la construction française, je lui présente mon approche stratégique autour de la capture de données sur chantier .... et là voila qu'il utilise un terme magique : la livraison sur chantier ... mais de données.</p>
+<p>Parceque c'est vrai au final, il y a tout un tas de solutions pour capter de la donnée, mais si on s'interesse à la façon de la mettre à disposition, c'est un tout autre sujet.</p>
+<p>De la livraison à pied d'oeuvre, de la livraison individuelle, de la livraison groupée ?? Quels sont les solutions complémentaires, quels sont les formats de données exploitables, comment garantir la connectivité sur le chantier ? Tout autant de questions nécessaires pour  avoir une vision de la chaine logistique de données sur un chantier.</p>
+<p>Vous le savez, j'ai une passion pour le "Pourquoi" ! Alors pourquoi devoir livrer de la données toute fraiche sur nos chantiers ? Comme d'habitude, prenons des exemples très concrets, pour comprendre l'objectif global qu'il y a derrière :</p>
+<p>Je veux mettre à disposition à toutes mes équipes sur le terrain, l'information qui vient d'être décidée en réunion travaux. La zone RDC sud n'est plus accessible car nous allons lancer l'installation de la deuxième grue. Je veux donc un système qui puissent informer toute personne sur le chantier, de ne plus entrer dans cette zone.</p>
+<p>Un autre exemple, je veux que mes équipes sur le terrain adapte leur méthode de pose des banches, car il pleut et il y a du vent. J'ai besoin de leur livrer l'information en temps et en heure pour qu'ils repassent au bureau.</p>
+<p>Un des points sensibles de cette livraison d'information, c'est le temps pour obtenir l'information lorsque nous en avons besoin.</p>
+<p>Vous le savez tout autant que moi, de nos jours, si vous voulez la météo à Paris, il faut qu'au moment ou vous en avez besoin :</p>
+<ul><li>La connexion se fasse très rapidement pour pousser votre requête (La page de google doit s'afficher en moins d'une seconde)</li><li>Que l'information délivrée soit pertinente au regard de votre demande (on ne veut pas la météo à Montpelier)</li><li>Que l'information sur la page web soit très lisible (nos yeux doivent trouver la zone intéressante en moins de deux secondes)</li></ul>
+<p>L'opération au total ne doit pas durer plus de 7 secondes, car après cela, la personne abandonnera et trouvera un autre moyen d'avoir cette information.</p>
+<p>Et bien sur un chantier, c'est pareil, c'est le temps nécessaire pour obtenir l'information qui va générer l'adoption de notre méthode de livraison. Il faut bien évidemment prendre en compte le temps que fera gagner l'information à l'opérateur, ce qui le poussera sans doute à attendre un peu plus longtemps dans certain cas.</p>
+<p>Prenons cet exemple, je veux que mes équipes puissent accéder à n'importe quel moment aux informations d'implantations des mannequins de fenêtre lors de la mise en place des banches. Le gain de temps peu être considéré comme important, car l'information est sensible et si nous n'avons pas la bonne, cela peut générer de fortes erreurs.</p>
+<p>Les uses cases :</p>
+<ul><li>Livraison d'implantation</li><li>Livraison de plans</li><li>Livraison de tâches</li><li>Livraison de méthodes</li></ul>
+<p>Quelques critères :</p>
+<ul><li>Format de sortie : .img, .mov, .json ...</li><li>Type de livraison : Personnelle - Impersonnelle</li><li>Effort pour pouvoir capter les données nécessaires au fonctionnement optimal</li><li>Temps pour livrer l'information</li><li>Type de livraison : Affichage, Projection, Son</li><li>Technologie nécessaire pour délivrer l'information (écran, téléphone, oreillettes ...)</li><li>Limites liées au réseau</li><li>Autonomie</li><li>Coût</li></ul>
+<p>Analogie livraison agroalimentaire :</p>
+<div class="tablewrap"><table><thead><tr><th>Solution</th><th>Entrepot de préparation commande</th><th>Transporteur</th><th>Zone de livraison</th><th>Point de vente</th></tr></thead><tbody><tr><td>Hublo</td><td>Sharepoint</td><td>Wifi / RJ45</td><td>Ecran</td><td>Base vie</td></tr><tr><td>Astralink</td><td>Maquette numérique</td><td>Wifi</td><td>Tablette</td><td>Mobile</td></tr><tr><td>Mechasys</td><td>PDF, Rvt files, Autocad files</td><td>SVG</td><td>Totem</td><td>Pièce</td></tr><tr><td>Dusty Robotics</td><td>Maquette</td><td></td><td>Robot</td><td>Sol</td></tr><tr><td>Smartcast</td><td>Maquette, PDF</td><td></td><td>Contreplaqué en sous face de plancher</td><td>Pièce</td></tr><tr><td>Light YX</td><td>??</td><td></td><td>Projecteur</td><td>Pièce</td></tr></tbody></table></div>
+<p>Préparation de données : Entrepot de stockage</p>
+<p>Vecteurs de transports (cloud, wifi ou autre influant sur le temps de transport) : Camion de livraison</p>
+<p>Zone de livraison : les endroits ou on peut utiliser</p>
+<p>Distribution : Magasin</p>
+<a class="bookmark" href="https://drive.google.com/file/d/19XJgp0TlTTHUO9fCWJJGAJtyuMQVGEGA/view?usp=sharing_eip&amp;ts=5d316d86"><b>drive.google.com</b><span>https://drive.google.com/file/d/19XJgp0TlTTHUO9fCWJJGAJtyuMQVGEGA/view?usp=sharing_eip&amp;ts=5d316d86</span></a>
+    </article>
+    <aside class="toc"></aside>
+  </div>
+</main>
+<section class="band related">
+  <div class="wrap">
+    <div class="pn">
+      <a href="real-time-data-capture.html"><small><span class="fr">Précédent</span><span class="en">Previous</span></small>Real time data capture on site</a>
+      <a class="next" href="collaboration-par-la-pensee.html"><small><span class="fr">Suivant</span><span class="en">Next</span></small>La collaboration par la pensée</a>
+    </div>
+    <h2><span class="fr">Dans le même thème</span><span class="en">Same theme</span></h2>
+    <div class="alist"><a href="real-time-data-capture.html"><b>Real time data capture on site</b><span><span class="fr">juillet 2019</span><span class="en">July 2019</span> · 3 min</span></a></div>
+  </div>
+</section>
+<footer class="band">
+  <div class="wrap"><span>Hedi Calabrese</span><span><a href="https://github.com/hedical">GitHub</a> · <a href="https://www.linkedin.com/in/h%C3%A9di-calabrese/">LinkedIn</a> · <a href="https://medium.com/@calabrese.hedi">Medium</a></span></div>
+</footer>
+<script src="reader.js"></script>
+</body>
+</html>

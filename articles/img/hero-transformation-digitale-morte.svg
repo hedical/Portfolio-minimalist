@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" role="img" aria-label="Par le hublot d'un avion, un chantier au sol où un écran d'information reste éteint">
+  <rect width="1200" height="600" fill="#d9d2c4"/>
+  <!-- cabin wall -->
+  <rect width="1200" height="600" fill="#e8e1d3"/>
+  <g fill="none" stroke="#cfc6b4" stroke-width="3"><path d="M0 70 H1200"/><path d="M0 530 H1200"/></g>
+  <!-- window -->
+  <rect x="380" y="60" width="440" height="480" rx="200" fill="#bdb3a0"/>
+  <rect x="404" y="84" width="392" height="432" rx="180" fill="#f1ebe0"/>
+  <defs><clipPath id="w"><rect x="428" y="108" width="344" height="384" rx="160"/></clipPath></defs>
+  <g clip-path="url(#w)">
+    <rect x="428" y="108" width="344" height="384" fill="#d8b37c"/>
+    <!-- fields and a road far below -->
+    <path d="M428 200 L772 150 V230 L428 290Z" fill="#c9a46a"/>
+    <path d="M428 360 L772 300 V380 L428 440Z" fill="#e4c793"/>
+    <path d="M428 330 L772 260" stroke="#3a2e26" stroke-width="10"/>
+    <!-- the construction site -->
+    <rect x="560" y="310" width="120" height="80" fill="#fbeedb"/>
+    <g stroke="#1b1512" stroke-width="4" fill="none"><rect x="575" y="325" width="40" height="50"/><rect x="625" y="325" width="40" height="50"/></g>
+    <path d="M540 300 h130" stroke="#1b1512" stroke-width="5"/><path d="M640 300 v90" stroke="#1b1512" stroke-width="5"/>
+    <!-- the dark screen totem -->
+    <rect x="510" y="360" width="34" height="46" fill="#1b1512"/>
+    <rect x="514" y="364" width="26" height="30" fill="#3a2e26"/>
+    <circle cx="527" cy="379" r="18" fill="none" stroke="#ff4a1c" stroke-width="3" stroke-dasharray="4 5"/>
+    <!-- clouds passing -->
+    <g fill="#ffffff" opacity=".85"><ellipse cx="470" cy="160" rx="70" ry="22"/><ellipse cx="720" cy="440" rx="90" ry="26"/><ellipse cx="680" cy="190" rx="40" ry="14"/></g>
+  </g>
+  <rect x="404" y="84" width="392" height="80" rx="40" fill="#e8e1d3" opacity=".9"/>
+  <!-- notebook on the tray table -->
+  <rect x="860" y="400" width="220" height="150" fill="#fbeedb" transform="rotate(-6 970 475)"/>
+  <g stroke="#b8a888" stroke-width="3" transform="rotate(-6 970 475)"><path d="M880 430 h160"/><path d="M880 452 h180"/><path d="M880 474 h140"/><path d="M880 496 h170"/></g>
+  <path d="M1040 470 l60 -60" stroke="#ff4a1c" stroke-width="8" stroke-linecap="round"/>
+</svg>
