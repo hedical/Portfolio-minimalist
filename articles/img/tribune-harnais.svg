@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 800" role="img" aria-label="Anatomie d'un harnais d'IA pour le contrôle technique. De haut en bas : usages ; garde-fous et traçabilité ; orchestration ; connaissance, compétences, outils métier, mémoire d'affaire ; protocoles ouverts ; moteurs de modèles et routage. Sur les côtés : évaluation et versionnage, gouvernance.">
+  <rect width="1100" height="800" fill="#fbf7f2"/>
+  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+    <!-- side bars: owned -->
+    <rect x="20" y="40" width="90" height="685" rx="12" fill="#ff4a1c"/>
+    <rect x="990" y="40" width="90" height="685" rx="12" fill="#ff4a1c"/>
+    <text transform="translate(75 382) rotate(-90)" font-size="28" font-weight="700" fill="#fff">Évaluation &amp; versionnage</text>
+    <text transform="translate(1045 382) rotate(-90)" font-size="28" font-weight="700" fill="#fff">Gouvernance (portées, risques)</text>
+
+    <!-- usages -->
+    <rect x="130" y="40" width="840" height="90" rx="12" fill="#fff" stroke="#1b1512" stroke-width="3"/>
+    <text x="550" y="78" font-size="28" font-weight="700" fill="#1b1512">Usages</text>
+    <text x="550" y="112" font-size="20" fill="#4a423d">collaborateurs · clients · applications métier</text>
+
+    <!-- guardrails: owned -->
+    <rect x="130" y="148" width="840" height="90" rx="12" fill="#ff4a1c"/>
+    <text x="550" y="186" font-size="28" font-weight="700" fill="#fff">Garde-fous &amp; traçabilité</text>
+    <text x="550" y="220" font-size="20" fill="#fff">carte de décision · périmètre · idempotence · humain signataire</text>
+
+    <!-- orchestration: mixed -->
+    <rect x="130" y="256" width="840" height="90" rx="12" fill="#fff0ea" stroke="#ff4a1c" stroke-width="3" stroke-dasharray="12 8"/>
+    <text x="550" y="294" font-size="28" font-weight="700" fill="#1b1512">Orchestration</text>
+    <text x="550" y="328" font-size="20" fill="#4a423d">workflows critiques explicites + agents généralistes</text>
+
+    <!-- four owned components -->
+    <g fill="#ff4a1c">
+      <rect x="130" y="364" width="198" height="160" rx="12"/>
+      <rect x="344" y="364" width="198" height="160" rx="12"/>
+      <rect x="558" y="364" width="198" height="160" rx="12"/>
+      <rect x="772" y="364" width="198" height="160" rx="12"/>
+    </g>
+    <g fill="#fff">
+      <text x="229" y="428" font-size="24" font-weight="700">Connaissance</text>
+      <text x="229" y="468" font-size="19">corpus</text><text x="229" y="494" font-size="19">guides</text>
+      <text x="443" y="428" font-size="24" font-weight="700">Compétences</text>
+      <text x="443" y="468" font-size="19">doctrine</text><text x="443" y="494" font-size="19">procédures</text>
+      <text x="657" y="428" font-size="24" font-weight="700">Outils métier</text>
+      <text x="657" y="468" font-size="19">API · plans</text><text x="657" y="494" font-size="19">CRM</text>
+      <text x="871" y="414" font-size="24" font-weight="700">Mémoire</text><text x="871" y="442" font-size="24" font-weight="700">d'affaire</text>
+      <text x="871" y="476" font-size="19">pièces</text><text x="871" y="502" font-size="19">échanges</text>
+    </g>
+
+    <!-- open protocols -->
+    <rect x="130" y="540" width="840" height="54" rx="10" fill="#fff" stroke="#cfc5bd" stroke-width="2.5"/>
+    <text x="550" y="575" font-size="21" fill="#1b1512">Protocoles ouverts (MCP, API)</text>
+
+    <!-- model engines: rented -->
+    <rect x="130" y="610" width="840" height="115" rx="12" fill="#d9d2cc"/>
+    <text x="550" y="656" font-size="28" font-weight="700" fill="#1b1512">Moteurs de modèles + routage</text>
+    <text x="550" y="694" font-size="20" fill="#4a423d">fermés · ouverts hébergés · locaux — interchangeables</text>
+  </g>
+
+  <!-- legend -->
+  <g font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#1b1512">
+    <rect x="130" y="750" width="26" height="26" rx="4" fill="#ff4a1c"/><text x="166" y="770">Vertical — à posséder</text>
+    <rect x="450" y="750" width="26" height="26" rx="4" fill="#d9d2cc"/><text x="486" y="770">Horizontal — à louer</text>
+    <rect x="760" y="750" width="26" height="26" rx="4" fill="#fff0ea" stroke="#ff4a1c" stroke-width="2.5" stroke-dasharray="5 4"/><text x="796" y="770">Mixte</text>
+  </g>
+</svg>
