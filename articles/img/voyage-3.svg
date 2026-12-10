@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" role="img" aria-label="Une terrasse au-dessus du Rhône : une menthe à l'eau et un téléphone qui affiche un tableau de tickets">
+  <rect width="1200" height="600" fill="#fbeedb"/>
+  <rect y="0" width="1200" height="250" fill="#f3d9ad"/>
+  <path d="M0 250 C300 230 900 236 1200 248 V330 H0Z" fill="#4a7a8c"/>
+  <g stroke="#fbeedb" stroke-width="3" opacity=".7"><path d="M140 280 h120"/><path d="M520 296 h160"/><path d="M900 276 h90"/></g>
+  <!-- parasol stripes of shade -->
+  <path d="M0 0 H1200 V70 Q600 120 0 70Z" fill="#ff4a1c"/>
+  <path d="M0 70 Q600 120 1200 70 V86 Q600 136 0 86Z" fill="#c8502c"/>
+  <!-- table -->
+  <ellipse cx="600" cy="470" rx="560" ry="150" fill="#ead2a5"/>
+  <ellipse cx="600" cy="470" rx="560" ry="150" fill="none" stroke="#d1b07a" stroke-width="6"/>
+  <!-- glass of menthe à l'eau -->
+  <ellipse cx="420" cy="500" rx="70" ry="18" fill="#c9ab76" opacity=".6"/>
+  <path d="M362 330 L376 494 Q420 508 464 494 L478 330Z" fill="#e9f3ee" opacity=".9"/>
+  <path d="M368 380 L378 494 Q420 508 462 494 L472 380Z" fill="#43a07f"/>
+  <ellipse cx="420" cy="380" rx="52" ry="10" fill="#6cc0a0"/>
+  <rect x="384" y="396" width="26" height="22" rx="4" fill="#e9f3ee" opacity=".8" transform="rotate(-12 397 407)"/>
+  <rect x="424" y="420" width="24" height="20" rx="4" fill="#e9f3ee" opacity=".8" transform="rotate(10 436 430)"/>
+  <path d="M440 300 L452 470" stroke="#ff4a1c" stroke-width="7" stroke-linecap="round"/>
+  <ellipse cx="420" cy="330" rx="58" ry="11" fill="none" stroke="#bcd5ca" stroke-width="3"/>
+  <!-- phone with a kanban board -->
+  <g transform="rotate(-8 760 450)">
+    <rect x="650" y="350" width="230" height="160" rx="18" fill="#1b1512"/>
+    <rect x="664" y="362" width="202" height="136" rx="8" fill="#fbeedb"/>
+    <g fill="#e2d6c4"><rect x="672" y="372" width="58" height="118" rx="4"/><rect x="736" y="372" width="58" height="118" rx="4"/><rect x="800" y="372" width="58" height="118" rx="4"/></g>
+    <g fill="#ffffff"><rect x="677" y="380" width="48" height="20" rx="3"/><rect x="677" y="406" width="48" height="20" rx="3"/><rect x="677" y="432" width="48" height="20" rx="3"/><rect x="741" y="380" width="48" height="20" rx="3"/><rect x="805" y="380" width="48" height="20" rx="3"/><rect x="805" y="406" width="48" height="20" rx="3"/></g>
+    <rect x="741" y="406" width="48" height="20" rx="3" fill="#ff4a1c"/>
+  </g>
+</svg>

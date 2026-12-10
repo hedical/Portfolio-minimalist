@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" role="img" aria-label="Deux jeunes diplômés côte à côte, même sac à dos, mêmes livres, au départ du même chemin qui se sépare en deux">
+  <rect width="1200" height="600" fill="#fbeedb"/>
+  <!-- the path that splits in two behind them -->
+  <path d="M600 600 C600 520 600 470 600 430 C520 380 360 330 120 300 L120 330 C340 360 500 400 560 440 L560 600Z" fill="#f3d9ad"/>
+  <path d="M600 600 C600 520 600 470 600 430 C680 380 840 330 1080 300 L1080 330 C860 360 700 400 640 440 L640 600Z" fill="#f3d9ad"/>
+  <circle cx="120" cy="300" r="22" fill="#d8b37c"/><circle cx="1080" cy="300" r="22" fill="#ff4a1c"/>
+  <!-- two identical students -->
+  <g id="s">
+    <circle cx="470" cy="250" r="36" fill="#1b1512"/>
+    <path d="M420 300 h100 l18 170 h-136z" fill="#ffffff" stroke="#1b1512" stroke-width="5"/>
+    <path d="M402 470 h50 v110 h-36z M488 470 h50 l-14 110 h-36z" fill="#3a2e26"/>
+    <path d="M408 300 q-30 10 -34 80 q-2 40 20 50 l26 -40z" fill="#ff4a1c"/>
+    <path d="M520 330 l40 70 l-30 20" fill="none" stroke="#1b1512" stroke-width="12" stroke-linecap="round"/>
+    <g><rect x="526" y="380" width="70" height="16" fill="#4a7a8c"/><rect x="530" y="396" width="64" height="16" fill="#d8b37c"/><rect x="524" y="412" width="72" height="16" fill="#4a7a8c"/></g>
+    <path d="M450 214 q20 -16 40 0" fill="none" stroke="#1b1512" stroke-width="6"/>
+  </g>
+  <use href="#s" transform="translate(260 0)"/>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" role="img" aria-label="Un message hors sujet : un chat dans les feuilles, sans rapport avec les véhicules autonomes">
+  <rect width="1200" height="600" fill="#f3d9ad"/>
+  <rect x="330" y="30" width="540" height="540" rx="20" fill="#ffffff" stroke="#1b1512" stroke-width="4"/>
+  <circle cx="390" cy="90" r="28" fill="#1b1512"/>
+  <g fill="#d8b37c"><rect x="432" y="72" width="200" height="14" rx="7"/><rect x="432" y="96" width="120" height="10" rx="5"/></g>
+  <g fill="#cbbda5"><rect x="362" y="140" width="476" height="12" rx="6"/><rect x="362" y="164" width="400" height="12" rx="6"/></g>
+  <!-- the picture: a cat among leaves -->
+  <rect x="362" y="196" width="476" height="300" rx="8" fill="#a9bd84"/>
+  <g fill="#7f9a5c"><path d="M362 496 q60 -120 140 -140 q-40 70 -60 140z"/><path d="M838 496 q-80 -160 -200 -170 q70 60 90 170z"/><path d="M560 496 q10 -90 70 -120 q-10 60 -20 120z"/></g>
+  <g fill="#3a2e26">
+    <ellipse cx="610" cy="420" rx="110" ry="60"/>
+    <circle cx="520" cy="370" r="52"/>
+    <path d="M480 330 l6 -48 l30 34z"/><path d="M540 324 l26 -40 l10 46z"/>
+    <path d="M716 420 q60 -10 70 -80" fill="none" stroke="#3a2e26" stroke-width="18" stroke-linecap="round"/>
+  </g>
+  <g fill="#f0b766"><ellipse cx="503" cy="364" rx="8" ry="10"/><ellipse cx="537" cy="364" rx="8" ry="10"/></g>
+  <path d="M514 386 l6 6 l6 -6" fill="none" stroke="#f3d9ad" stroke-width="3"/>
+  <!-- question mark: off topic -->
+  <circle cx="790" cy="250" r="30" fill="#ff4a1c"/>
+  <path d="M780 240 q10 -16 20 0 q0 10 -10 14 v6" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round"/><circle cx="790" cy="268" r="3.5" fill="#ffffff"/>
+  <g fill="#cbbda5"><rect x="362" y="520" width="160" height="12" rx="6"/></g>
+</svg>

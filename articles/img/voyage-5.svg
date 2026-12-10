@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" role="img" aria-label="Dimanche matin sur les quais du Rhône : des platanes, le fleuve, une tasse de café sur une table">
+  <rect width="1200" height="600" fill="#fbf1df"/>
+  <path d="M0 300 C300 286 900 292 1200 300 V400 H0Z" fill="#6d9aa6"/>
+  <g stroke="#fbf1df" stroke-width="3" opacity=".7"><path d="M80 330 h120"/><path d="M420 350 h160"/><path d="M880 326 h100"/><path d="M1000 366 h140"/></g>
+  <rect y="390" width="1200" height="40" fill="#d8b37c"/>
+  <!-- plane trees: mottled trunks and round crowns -->
+  <g>
+    <circle cx="160" cy="120" r="120" fill="#9bb07a"/><circle cx="270" cy="90" r="100" fill="#86a065"/>
+    <circle cx="840" cy="110" r="120" fill="#9bb07a"/><circle cx="960" cy="80" r="110" fill="#86a065"/><circle cx="1110" cy="130" r="100" fill="#9bb07a"/>
+  </g>
+  <g>
+    <path d="M200 160 q-10 120 -4 240 h40 q6 -120 -4 -240z" fill="#d9cdb2"/>
+    <g fill="#8f8466"><ellipse cx="210" cy="230" rx="10" ry="16"/><ellipse cx="224" cy="300" rx="12" ry="18"/><ellipse cx="206" cy="360" rx="9" ry="14"/></g>
+    <path d="M900 150 q-10 130 -4 250 h44 q6 -130 -4 -250z" fill="#d9cdb2"/>
+    <g fill="#8f8466"><ellipse cx="912" cy="220" rx="11" ry="16"/><ellipse cx="928" cy="290" rx="12" ry="18"/><ellipse cx="908" cy="360" rx="10" ry="15"/></g>
+  </g>
+  <!-- café table in the foreground -->
+  <path d="M0 470 Q600 430 1200 470 V600 H0Z" fill="#1b1512"/>
+  <ellipse cx="600" cy="520" rx="300" ry="54" fill="#e6cfa3"/>
+  <ellipse cx="600" cy="512" rx="96" ry="22" fill="#fffaf2"/>
+  <path d="M548 466 h104 l-10 44 q-42 12 -84 0z" fill="#fffaf2"/>
+  <ellipse cx="600" cy="468" rx="52" ry="10" fill="#5a3a24"/>
+  <path d="M652 474 q30 2 26 20 q-4 16 -32 14" fill="none" stroke="#fffaf2" stroke-width="8"/>
+  <g fill="none" stroke="#c8502c" stroke-width="4" stroke-linecap="round" opacity=".8"><path d="M584 450 q-12 -20 4 -40 q12 -16 0 -34"/><path d="M616 446 q-12 -20 4 -40 q12 -16 0 -34"/></g>
+</svg>

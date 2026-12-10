@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="fr" data-l="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Real time data capture on site</title>
+<meta name="claude:search" content="Article de blog en français : Real time data capture on site. Page de lecture avec sommaire, temps de lecture, thème et articles liés, en noir et blanc avec un accent vermillon.">
+<meta name="description" content="Après avoir découvert centaines de solutions pour atteindre le même but « obtenir de la donnée en temps réel », j’ai décidé de prendre un peu de temps pour cartographier les…">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Sofia+Sans+Condensed:wght@800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="reader.css">
+</head>
+<body>
+<div class="progress" id="progress"></div>
+<nav>
+  <div class="wrap">
+    <a class="logo" href="../index.html">H<b>C</b></a>
+    <div class="links">
+      <a href="../index.html#today"><span class="fr">Aujourd'hui</span><span class="en">Today</span></a>
+      <a href="../index.html#projects"><span class="fr">Projets</span><span class="en">Projects</span></a>
+      <a href="index.html" aria-current="false">Articles</a>
+      <a href="../index.html#path"><span class="fr">Parcours</span><span class="en">Background</span></a>
+    </div>
+    <button class="lang" id="lang" type="button" aria-label="Switch to English / Passer en français"><span class="fr">EN</span><span class="en">FR</span></button>
+  </div>
+</nav>
+<header class="band ahead">
+  <div class="wrap">
+    <a class="back" href="index.html">← <span class="fr">Tous les articles</span><span class="en">All articles</span></a>
+    <a class="theme" href="index.html#chantier"><span class="fr">Construction et données</span><span class="en">Construction and data</span></a>
+    <h1>Real time data capture on site</h1>
+    
+    <p class="meta"><span class="fr">juillet 2019</span><span class="en">July 2019</span> · <span class="fr">3 min de lecture</span><span class="en">3 min read</span> · <span class="tagrow"><span>data management</span><span>construction</span></span></p>
+    <p class="en note">This article is in French.</p>
+  </div>
+</header>
+<figure class="herofig"><img src="img/hero-real-time-data-capture.svg" alt=""></figure>
+<main class="band reader">
+  <div class="wrap rgrid">
+    <article class="prose">
+<p class="lede"><b><span class="c-orange_bg">Après avoir découvert centaines de solutions pour atteindre le même but « obtenir de la donnée en temps réel », j’ai décidé de prendre un peu de temps pour cartographier les différentes solutions rencontrées.</span></b> Du drône équipé d’un LIDAR en passant par le robot utilisant une caméra 360° ou d’une application permettant de géo localiser les travailleurs J’aurais pu appeler cet article « Approche systèmique de la capture de données sur chantier », mais j’aurais eu assurément moins de lecteurs !<br></p>
+<p><i><b>Obtenir de la donnée en temps réel ? Ok mais pourquoi ?</b></i></p>
+<p>C’est en effet la grande question, et c’est certainement ce qui va guider votre choix. Et il faut décomposer ce pourquoi en deux parties.</p>
+<p>Le <b>premier pourquoi </b>est la raison pour laquelle vous vous intéresser à ce sujet. « <i>J’en ai marre de devoir compter tous les jours le nombre de personnes sur mon chantier</i> » est par exemple une possibilité, comme « <i>Je veux savoir la quantité de matériaux utilisée sur le chantier au jour le jour</i> » en est un autre.</p>
+<p>Le <b>deuxième pourquoi </b>arrivera par la suite à vous assez rapidement : Si on reprend le premier exemple « <i>Maintenant que cela fonctionne, je veux savoir sur les personnes comptabilisés sur mon chantier, combien font partie de la société A et combien de la société B en temps réel</i> ». On cherche alors à avoir une information plus précise, accessible à n’importe quel moment, avec un accès à l’historique. Il en est de même pour le second exemple : « <i>Je veux désormais savoir combien de béton à été utilisé, et combien de rails en aluminium ont été consommés</i> ». Je cherche alors à différencier les matériaux. <b>Mais au final à quoi bon ? </b>Pour mettre à jour les quantités, et la facturation ? La vraie raison, est que nous cherchons tous à savoir est l’état de santé de notre projet, car c’est l’élément clef permettant de déclencher les phases suivantes, de détecter les retards, de déclencher les facturations … et tout un tas d’autres actions. C’est finalement l’état de santé de notre entreprise qui est en jeu et son pilotage en temps réel, pour être sur de prendre les bonnes décisions au bon moment. Sur le projet, nous sommes donc amené à suivre : Les ressources humaines, l’activité en cours, la qualité des ouvrages réalisés, les flux entrants et sortants, les engins et machines, les outils et matériels, les risques.</p>
+<blockquote><p>Personnes + Matériaux + Matériel + Méthodologie + Qualité = Element déterminants l'avancement du projet</p></blockquote>
+<p><i><b>L’acquisition, le vecteur et le traitement : les parties du système d’acquisition</b></i></p>
+<p>L’<b>acquisition</b> représente la solution que vous allez utiliser pour récupérer votre information. On peut penser à une caméra, un LIDAR, un capteur ou une application installée sur un smartphone.</p>
+<p>Le <b>vecteur</b> représente la solution (objet, outil, personne) qui permettra de faire l’acquisition. Si nous prenons l’exemple de la caméra, le vecteur peut être un homme, un mur, un drône ou bien un pied fixe. Il est déterminant car en fonction du vecteur, on pourra acquérir plus ou moins de données.</p>
+<p>Le <b>traitement</b> est le processus avant de pouvoir exploiter la donnée brute. Reprenons l’exemple de la caméra et notre comptage de personnes sur le chantier. On obtient des fichiers .img/.jpg/.bmp, qu’ils faut alors transformer en nombre de personnes. Les données issues du traitement doivent être compatible avec le modèle de données du projet, pour que le système d’acquisition joue un rôle efficace dans le pilotage de l’entreprise.</p>
+<p>Ce ne sont bien évidemment pas les seules questions à se poser, mais ces trois éléments permettent de constituer votre système d’acquisition, qui permettra ensuite un pilotage plus précis du chantier et de l’entreprise.</p>
+    </article>
+    <aside class="toc"></aside>
+  </div>
+</main>
+<section class="band related">
+  <div class="wrap">
+    <div class="pn">
+      <a href="voyage-avec-ma-mere.html"><small><span class="fr">Précédent</span><span class="en">Previous</span></small>Voyage avec ma mère</a>
+      <a class="next" href="livraison-de-donnees.html"><small><span class="fr">Suivant</span><span class="en">Next</span></small>Livraison de données à pied d’œuvre</a>
+    </div>
+    <h2><span class="fr">Dans le même thème</span><span class="en">Same theme</span></h2>
+    <div class="alist"><a href="livraison-de-donnees.html"><b>Livraison de données à pied d’œuvre</b><span><span class="fr">juillet 2019</span><span class="en">July 2019</span> · 4 min</span></a></div>
+  </div>
+</section>
+<footer class="band">
+  <div class="wrap"><span>Hedi Calabrese</span><span><a href="https://github.com/hedical">GitHub</a> · <a href="https://www.linkedin.com/in/h%C3%A9di-calabrese/">LinkedIn</a> · <a href="https://medium.com/@calabrese.hedi">Medium</a></span></div>
+</footer>
+<script src="reader.js"></script>
+</body>
+</html>

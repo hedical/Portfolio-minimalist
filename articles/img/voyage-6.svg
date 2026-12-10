@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" role="img" aria-label="Le dernier concert : un piano à queue dans la lumière, une portée de notes dont une seule, vermillon, sort de la ligne">
+  <defs><radialGradient id="l6" cx=".5" cy=".9" r=".6"><stop offset="0" stop-color="#f5ddb3"/><stop offset="1" stop-color="#17110e"/></radialGradient></defs>
+  <rect width="1200" height="600" fill="#17110e"/>
+  <ellipse cx="600" cy="520" rx="520" ry="210" fill="url(#l6)" opacity=".85"/>
+  <!-- staff of music across the dark -->
+  <g stroke="#e7cfa3" stroke-width="2" opacity=".55"><path d="M60 90 H1140"/><path d="M60 110 H1140"/><path d="M60 130 H1140"/><path d="M60 150 H1140"/><path d="M60 170 H1140"/></g>
+  <g fill="#e7cfa3">
+    <ellipse cx="160" cy="160" rx="12" ry="9" transform="rotate(-20 160 160)"/><rect x="170" y="100" width="3" height="60"/>
+    <ellipse cx="290" cy="140" rx="12" ry="9" transform="rotate(-20 290 140)"/><rect x="300" y="80" width="3" height="60"/>
+    <ellipse cx="420" cy="150" rx="12" ry="9" transform="rotate(-20 420 150)"/><rect x="430" y="90" width="3" height="60"/>
+    <ellipse cx="560" cy="120" rx="12" ry="9" transform="rotate(-20 560 120)"/><rect x="570" y="60" width="3" height="60"/>
+    <ellipse cx="860" cy="130" rx="12" ry="9" transform="rotate(-20 860 130)"/><rect x="870" y="70" width="3" height="60"/>
+    <ellipse cx="990" cy="160" rx="12" ry="9" transform="rotate(-20 990 160)"/><rect x="1000" y="100" width="3" height="60"/>
+  </g>
+  <!-- the note that hesitates -->
+  <ellipse cx="716" cy="152" rx="13" ry="10" transform="rotate(-28 716 152)" fill="#ff4a1c"/><rect x="727" y="90" width="3" height="60" fill="#ff4a1c" transform="rotate(6 728 120)"/>
+  <circle cx="716" cy="152" r="30" fill="none" stroke="#ff4a1c" stroke-width="2" stroke-dasharray="4 6" opacity=".8"/>
+  <!-- grand piano -->
+  <path d="M330 420 Q330 330 470 330 H760 Q900 330 900 380 Q900 420 840 426 Q780 432 760 470 H360 Q330 470 330 420Z" fill="#0b0807"/>
+  <path d="M470 330 L700 230 L716 238 L520 330Z" fill="#0b0807"/>
+  <rect x="360" y="462" width="400" height="18" fill="#0b0807"/>
+  <g fill="#fffaf2"><rect x="372" y="466" width="376" height="10"/></g>
+  <g fill="#0b0807"><rect x="390" y="466" width="5" height="6"/><rect x="420" y="466" width="5" height="6"/><rect x="460" y="466" width="5" height="6"/><rect x="490" y="466" width="5" height="6"/><rect x="520" y="466" width="5" height="6"/><rect x="560" y="466" width="5" height="6"/><rect x="590" y="466" width="5" height="6"/><rect x="630" y="466" width="5" height="6"/><rect x="660" y="466" width="5" height="6"/><rect x="690" y="466" width="5" height="6"/><rect x="730" y="466" width="5" height="6"/></g>
+  <rect x="380" y="480" width="12" height="80" fill="#0b0807"/><rect x="730" y="480" width="12" height="80" fill="#0b0807"/><rect x="850" y="420" width="12" height="140" fill="#0b0807"/>
+  <!-- pianist -->
+  <g fill="#0b0807"><circle cx="560" cy="392" r="16"/><path d="M540 410 h40 l10 70 h-60z"/></g>
+  <rect x="520" y="500" width="90" height="14" fill="#0b0807"/>
+</svg>

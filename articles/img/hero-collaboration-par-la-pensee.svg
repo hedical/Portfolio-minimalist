@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" role="img" aria-label="Trois profils de personnes dont les pensées, sous forme de bulles, sont reliées à une barre de recherche commune">
+  <rect width="1200" height="600" fill="#fbeedb"/>
+  <rect y="430" width="1200" height="170" fill="#f3d9ad"/>
+  <!-- links from thoughts to the shared search bar -->
+  <g fill="none" stroke="#ff4a1c" stroke-width="4" stroke-dasharray="2 10" stroke-linecap="round">
+    <path d="M250 150 C350 110 450 120 520 140"/>
+    <path d="M600 110 L600 140"/>
+    <path d="M950 150 C850 110 750 120 680 140"/>
+  </g>
+  <!-- search bar -->
+  <rect x="420" y="140" width="360" height="64" rx="32" fill="#ffffff" stroke="#1b1512" stroke-width="5"/>
+  <circle cx="730" cy="170" r="13" fill="none" stroke="#1b1512" stroke-width="5"/><path d="M740 180 l12 12" stroke="#1b1512" stroke-width="5" stroke-linecap="round"/>
+  <g fill="#d8b37c"><rect x="450" y="164" width="120" height="12" rx="6"/><rect x="580" y="164" width="60" height="12" rx="6"/></g>
+  <!-- three heads in profile -->
+  <g fill="#1b1512">
+    <path d="M150 560 V420 q0 -70 70 -86 q-6 -40 30 -60 q60 -30 100 20 q20 30 6 66 l20 28 l-22 8 q6 40 -30 50 l-14 0 V560Z"/>
+    <path d="M520 560 V430 q0 -70 70 -86 q-6 -40 30 -60 q60 -30 100 20 q20 30 6 66 l20 28 l-22 8 q6 40 -30 50 l-14 0 V560Z" transform="translate(-30 -10)"/>
+    <path d="M1050 560 V420 q0 -70 -70 -86 q6 -40 -30 -60 q-60 -30 -100 20 q-20 30 -6 66 l-20 28 l22 8 q-6 40 30 50 l14 0 V560Z"/>
+  </g>
+  <!-- thought bubbles: a note, a chart, a plan -->
+  <g>
+    <circle cx="230" cy="190" r="70" fill="#ffffff" stroke="#1b1512" stroke-width="4"/><circle cx="250" cy="280" r="12" fill="#ffffff" stroke="#1b1512" stroke-width="4"/>
+    <g fill="#d8b37c"><rect x="190" y="160" width="80" height="10" rx="5"/><rect x="190" y="180" width="60" height="10" rx="5"/><rect x="190" y="200" width="70" height="10" rx="5"/></g>
+    <circle cx="590" cy="60" r="50" fill="#ffffff" stroke="#1b1512" stroke-width="4"/>
+    <g fill="#ff4a1c"><rect x="562" y="62" width="14" height="22"/><rect x="582" y="48" width="14" height="36"/><rect x="602" y="36" width="14" height="48"/></g>
+    <circle cx="970" cy="190" r="70" fill="#ffffff" stroke="#1b1512" stroke-width="4"/><circle cx="950" cy="280" r="12" fill="#ffffff" stroke="#1b1512" stroke-width="4"/>
+    <g fill="none" stroke="#4a7a8c" stroke-width="5"><rect x="935" y="160" width="40" height="30"/><rect x="985" y="200" width="30" height="22"/><path d="M975 175 h20 v25"/></g>
+  </g>
+</svg>

@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="fr" data-l="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Minute Bizz · Hedi Calabrese</title>
+<meta name="claude:search" content="Page de visionnage d'une série de cinq courtes vidéos en français sur la transformation numérique du BTP. Un grand lecteur vidéo sur fond sombre, la liste des épisodes avec vignettes et durées, et des boutons épisode précédent et suivant, comme une salle de projection.">
+<meta name="description" content="Minute Bizz : cinq vidéos courtes sur la façon dont des acteurs du numérique pourraient bousculer le BTP.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Sofia+Sans+Condensed:wght@800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="articles/reader.css">
+<style>
+/* screening room: the player on a dark band, episodes as a playlist beside it */
+.room{background:#120d0b;color:#f4ede9}
+.screen{display:grid;grid-template-columns:minmax(0,2.2fr) minmax(0,1fr);gap:28px;align-items:start}
+.player video{display:block;width:100%;aspect-ratio:16/9;background:#000;border-radius:8px}
+.now{display:flex;flex-wrap:wrap;align-items:center;gap:10px 20px;margin-top:18px}
+.now h2{font-size:clamp(28px,3.4vw,42px);color:#f4ede9;margin-right:auto}
+.now .n{display:block;font:600 13px/1 "Instrument Sans",sans-serif;color:#b9aca5;margin-bottom:8px}
+.ctl{display:flex;gap:8px}
+.ctl button{min-height:44px;padding:0 18px;border-radius:22px;border:1px solid #f4ede9;background:transparent;color:#f4ede9;font:600 15px/1 "Instrument Sans",sans-serif;cursor:pointer}
+.ctl button:hover:not(:disabled){background:#f4ede9;color:#120d0b}
+.ctl button:disabled{opacity:.35;cursor:default}
+.list{display:flex;flex-direction:column;gap:6px;margin:0;padding:0;list-style:none}
+.list button{display:grid;grid-template-columns:120px minmax(0,1fr);gap:12px;align-items:center;width:100%;padding:8px;border:0;border-radius:8px;background:transparent;color:#f4ede9;text-align:left;cursor:pointer;font:500 15px/1.3 "Instrument Sans",sans-serif}
+.list button:hover{background:#221a16}
+.list button[aria-current=true]{background:#2a1510;box-shadow:inset 3px 0 0 #ff4a1c}
+.list img{width:120px;aspect-ratio:16/9;object-fit:cover;border-radius:5px;display:block}
+.list b{display:block;font-weight:600}
+.list span{display:block;font-size:13px;color:#b9aca5;margin-top:3px;font-variant-numeric:tabular-nums}
+.list .k{font-size:12px;color:#ff7a55}
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 48px}
+.about h2{font-size:clamp(26px,3vw,34px);margin-bottom:10px}
+.about p{color:var(--mute)}
+.about .tags{margin-top:14px}
+@media(max-width:900px){.screen,.about{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<nav>
+  <div class="wrap">
+    <a class="logo" href="index.html">H<b>C</b></a>
+    <div class="links">
+      <a href="index.html#today"><span class="fr">Aujourd'hui</span><span class="en">Today</span></a>
+      <a href="index.html#projects"><span class="fr">Projets</span><span class="en">Projects</span></a>
+      <a href="index.html#origins" aria-current="true"><span class="fr">Débuts</span><span class="en">Early work</span></a>
+      <a href="articles/index.html">Articles</a>
+      <a href="index.html#path"><span class="fr">Parcours</span><span class="en">Background</span></a>
+    </div>
+    <button class="lang" id="lang" type="button" aria-label="Switch to English / Passer en français"><span class="fr">EN</span><span class="en">FR</span></button>
+  </div>
+</nav>
+
+<header class="band ihead">
+  <div class="wrap">
+    <a class="back" href="index.html#origins">← <span class="fr">Débuts</span><span class="en">Early work</span></a>
+    <h1>Minute Bizz</h1>
+    <p class="chapeau">
+      <span class="fr">Une série de vidéos courtes, lancée en 2018, pour expliquer comment des acteurs purement numériques pourraient bousculer le BTP. Le défi : trouver chaque fois un exemple célèbre qui fait comprendre l'idée en un instant.</span>
+      <span class="en">A series of short videos, launched in 2018, explaining how purely digital players could disrupt the construction industry. The challenge: finding a famous example each time that makes the idea click instantly.</span>
+    </p>
+    <p class="stats" id="stats"></p>
+  </div>
+</header>
+
+<main class="band room">
+  <div class="wrap screen">
+    <div class="player">
+      <video id="video" controls preload="metadata" playsinline></video>
+      <div class="now">
+        <div><span class="n" id="num"></span><h2 id="title"></h2></div>
+        <div class="ctl">
+          <button type="button" id="prev">← <span class="fr">Précédent</span><span class="en">Previous</span></button>
+          <button type="button" id="next"><span class="fr">Suivant</span><span class="en">Next</span> →</button>
+        </div>
+      </div>
+    </div>
+    <ol class="list" id="list" aria-label="Épisodes"></ol>
+  </div>
+</main>
+
+<section class="band">
+  <div class="wrap about">
+    <div>
+      <h2><span class="fr">Le projet</span><span class="en">The project</span></h2>
+      <p><span class="fr">Un projet personnel lancé en 2018, quand je travaillais dans l'open innovation d'un grand groupe de construction. Montage sous DaVinci Resolve, son sous Audacity.</span><span class="en">A personal project started in 2018, while I was working in open innovation at a large construction group. Edited in DaVinci Resolve, sound in Audacity.</span></p>
+      <div class="tags"><span>DaVinci Resolve</span><span>Audacity</span><span><span class="fr">Écriture</span><span class="en">Scriptwriting</span></span><span><span class="fr">En français</span><span class="en">In French</span></span></div>
+    </div>
+    <div>
+      <h2><span class="fr">Dans la même veine</span><span class="en">Along the same lines</span></h2>
+      <p><span class="fr">Les articles écrits à la même époque, et, plus récemment, un studio virtuel multicaméra qui monte des vidéos par IA.</span><span class="en">The articles written at the same time and, more recently, a virtual multicam studio that edits videos with AI.</span></p>
+      <p style="margin-top:14px"><a href="index.html#p-studio"><span class="fr">Voir le studio virtuel</span><span class="en">See the virtual studio</span> →</a> · <a href="articles/index.html"><span class="fr">Lire les articles</span><span class="en">Read the articles</span> →</a></p>
+    </div>
+  </div>
+</section>
+
+<footer class="band">
+  <div class="wrap"><span>Hedi Calabrese</span><span><a href="https://github.com/hedical">GitHub</a> · <a href="https://www.linkedin.com/in/h%C3%A9di-calabrese/">LinkedIn</a> · <a href="https://medium.com/@calabrese.hedi">Medium</a></span></div>
+</footer>
+
+<script src="articles/reader.js"></script>
+<script>
+{
+  const EP = [
+    { id: 'experience-utilisateur-btp', fr: 'Expérience utilisateur BTP', en: 'User experience in construction', d: '1:40' },
+    { id: 'vente-de-donnees-btp', fr: 'Vente de données BTP', en: 'Selling construction data', d: '1:50' },
+    { id: 'constructeur-qui-construit-pas', fr: 'Constructeur qui construit pas', en: 'The builder that doesn’t build', d: '4:16' },
+    { id: 'life-network', fr: 'Life Network', en: 'Life Network', d: '1:16' },
+    { id: 'upcontractors', fr: 'UpContractors', en: 'UpContractors', d: '2:39' }
+  ];
+  const t = o => `<span class="fr">${o.fr}</span><span class="en">${o.en}</span>`;
+  const secs = d => { const [m, s] = d.split(':').map(Number); return m * 60 + s; };
+  const total = Math.round(EP.reduce((a, e) => a + secs(e.d), 0) / 60);
+  document.getElementById('stats').innerHTML = t({ fr: `2018 · ${EP.length} épisodes · ${total} minutes en tout · en français`, en: `2018 · ${EP.length} episodes · ${total} minutes in all · in French` });
+
+  const video = document.getElementById('video');
+  const list = document.getElementById('list');
+  list.innerHTML = EP.map((e, i) => `<li><button type="button" data-i="${i}">
+    <img src="assets/video/${e.id}.jpg" alt="" loading="lazy">
+    <span><span class="k">${t({ fr: 'Épisode ' + (i + 1), en: 'Episode ' + (i + 1) })}</span><b>${t(e)}</b><span>${e.d}</span></span></button></li>`).join('');
+
+  let cur = -1;
+  const show = (i, play) => {
+    i = Math.max(0, Math.min(EP.length - 1, i));
+    const e = EP[i];
+    if (i !== cur) {
+      video.poster = `assets/video/${e.id}.jpg`;
+      video.src = `assets/video/${e.id}.mp4`;
+      cur = i;
+    }
+    document.getElementById('title').innerHTML = t(e);
+    document.getElementById('num').innerHTML = t({ fr: `Épisode ${i + 1} sur ${EP.length} · ${e.d}`, en: `Episode ${i + 1} of ${EP.length} · ${e.d}` });
+    list.querySelectorAll('button').forEach((b, j) => b.setAttribute('aria-current', String(j === i)));
+    document.getElementById('prev').disabled = i === 0;
+    document.getElementById('next').disabled = i === EP.length - 1;
+    if (location.hash.slice(1) !== e.id) { try { history.replaceState(null, '', '#' + e.id); } catch (err) {} }
+    if (play) video.play().catch(() => {});
+  };
+  list.addEventListener('click', ev => { const b = ev.target.closest('button'); if (b) { show(+b.dataset.i, true); video.scrollIntoView({ behavior: 'smooth', block: 'center' }); } });
+  document.getElementById('prev').addEventListener('click', () => show(cur - 1, true));
+  document.getElementById('next').addEventListener('click', () => show(cur + 1, true));
+  video.addEventListener('ended', () => { if (cur < EP.length - 1) show(cur + 1, true); });
+  const fromHash = () => { const i = EP.findIndex(e => e.id === location.hash.slice(1)); show(i < 0 ? 0 : i, false); };
+  addEventListener('hashchange', fromHash);
+  fromHash();
+}
+</script>
+</body>
+</html>

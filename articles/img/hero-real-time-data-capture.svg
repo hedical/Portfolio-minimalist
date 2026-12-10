@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" role="img" aria-label="Un chantier vu de loin : une grue, un bâtiment en structure, un drone qui scanne, une caméra sur mât et un compagnon avec son téléphone, reliés par des ondes de données">
+  <defs><linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbeedb"/><stop offset="1" stop-color="#f3d9ad"/></linearGradient></defs>
+  <rect width="1200" height="600" fill="url(#sk)"/>
+  <rect y="480" width="1200" height="120" fill="#d8b37c"/>
+  <!-- building frame -->
+  <g fill="none" stroke="#1b1512" stroke-width="10">
+    <rect x="420" y="250" width="340" height="230"/>
+    <path d="M420 327 H760"/><path d="M420 404 H760"/><path d="M533 250 V480"/><path d="M646 250 V480"/>
+  </g>
+  <rect x="420" y="404" width="113" height="76" fill="#fbeedb"/><rect x="533" y="327" width="113" height="77" fill="#fbeedb"/>
+  <!-- crane -->
+  <g fill="#1b1512">
+    <rect x="860" y="90" width="22" height="390"/>
+    <rect x="620" y="82" width="440" height="16"/>
+    <rect x="1010" y="98" width="40" height="40"/>
+    <path d="M860 90 l11 -40 l11 40z"/>
+  </g>
+  <path d="M700 98 V230" stroke="#1b1512" stroke-width="4"/><rect x="680" y="230" width="40" height="22" fill="#ff4a1c"/>
+  <!-- drone with scan cone -->
+  <path d="M260 160 L150 400 H370Z" fill="#ff4a1c" opacity=".18"/>
+  <g fill="#1b1512"><rect x="230" y="146" width="60" height="18" rx="6"/><path d="M200 146 h120" stroke="#1b1512" stroke-width="5"/><ellipse cx="200" cy="140" rx="26" ry="5"/><ellipse cx="320" cy="140" rx="26" ry="5"/></g>
+  <circle cx="260" cy="170" r="7" fill="#ff4a1c"/>
+  <!-- camera on a pole -->
+  <rect x="1100" y="260" width="10" height="220" fill="#1b1512"/><rect x="1072" y="244" width="56" height="28" rx="4" fill="#1b1512"/><circle cx="1076" cy="258" r="7" fill="#ff4a1c"/>
+  <!-- worker with a phone -->
+  <g fill="#1b1512"><circle cx="330" cy="398" r="14"/><path d="M314 414 h32 l6 66 h-44z"/></g>
+  <path d="M316 392 q14 -16 28 0z" fill="#ff4a1c"/>
+  <rect x="348" y="420" width="12" height="20" rx="2" fill="#4a7a8c"/>
+  <!-- data waves -->
+  <g fill="none" stroke="#4a7a8c" stroke-width="4" stroke-linecap="round">
+    <path d="M368 412 q16 -16 0 -32"/><path d="M380 420 q28 -28 0 -56"/>
+    <path d="M1060 250 q-16 -16 0 -32"/><path d="M1048 258 q-28 -28 0 -56"/>
+    <path d="M290 120 q16 -16 32 0"/><path d="M280 104 q26 -28 52 0"/>
+  </g>
+</svg>

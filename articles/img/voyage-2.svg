@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" role="img" aria-label="Le théâtre antique de nuit : gradins en arc de cercle, un saxophoniste seul dans la lumière">
+  <defs>
+    <linearGradient id="n2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#140f0d"/><stop offset="1" stop-color="#3a2a22"/></linearGradient>
+    <radialGradient id="spot" cx=".5" cy="1" r=".7"><stop offset="0" stop-color="#ffb08f" stop-opacity=".95"/><stop offset="1" stop-color="#ff4a1c" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1200" height="600" fill="url(#n2)"/>
+  <g fill="#fbeedb"><circle cx="120" cy="70" r="2"/><circle cx="260" cy="40" r="1.6"/><circle cx="420" cy="90" r="2"/><circle cx="980" cy="60" r="2"/><circle cx="1080" cy="120" r="1.6"/><circle cx="760" cy="40" r="1.6"/><circle cx="580" cy="70" r="1.4"/></g>
+  <!-- tiers of the cavea -->
+  <g fill="none" stroke="#e7cfa3" stroke-linecap="round">
+    <path d="M40 600 A560 430 0 0 1 1160 600" stroke-width="10" opacity=".35"/>
+    <path d="M110 600 A490 370 0 0 1 1090 600" stroke-width="10" opacity=".45"/>
+    <path d="M180 600 A420 310 0 0 1 1020 600" stroke-width="10" opacity=".55"/>
+    <path d="M250 600 A350 250 0 0 1 950 600" stroke-width="10" opacity=".65"/>
+    <path d="M320 600 A280 190 0 0 1 880 600" stroke-width="10" opacity=".8"/>
+  </g>
+  <!-- the audience, a row of heads -->
+  <g fill="#140f0d"><circle cx="300" cy="520" r="11"/><circle cx="330" cy="512" r="11"/><circle cx="362" cy="506" r="11"/><circle cx="838" cy="506" r="11"/><circle cx="870" cy="512" r="11"/><circle cx="900" cy="520" r="11"/></g>
+  <!-- light and stage -->
+  <path d="M600 160 L470 560 H730Z" fill="url(#spot)" opacity=".8"/>
+  <rect x="420" y="556" width="360" height="44" fill="#1b1512"/>
+  <!-- saxophonist -->
+  <g fill="#140f0d">
+    <circle cx="600" cy="420" r="17"/>
+    <path d="M584 440 h32 l8 74 h-48z"/>
+    <rect x="583" y="512" width="12" height="44"/><rect x="605" y="512" width="12" height="44"/>
+    <path d="M618 452 l36 48 q6 16 -10 18 q-16 0 -14 -16 l-24 -40z"/>
+  </g>
+  <path d="M612 434 l20 10" stroke="#ff4a1c" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="652" cy="506" r="9" fill="#ff4a1c"/>
+</svg>

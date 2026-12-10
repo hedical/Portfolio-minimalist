@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" role="img" aria-label="Sur la route du retour : le Rhône et le soleil dans le rétroviseur, un chapeau de paille posé sur le siège passager">
+  <defs>
+    <linearGradient id="s7" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f8e3c2"/><stop offset="1" stop-color="#eecb94"/></linearGradient>
+    <clipPath id="m7"><rect x="390" y="70" width="420" height="150" rx="40"/></clipPath>
+  </defs>
+  <rect width="1200" height="600" fill="url(#s7)"/>
+  <!-- road ahead -->
+  <path d="M0 330 C300 300 900 300 1200 330 V600 H0Z" fill="#e2c28c"/>
+  <path d="M600 320 L200 600 H1000Z" fill="#3a2e26"/>
+  <path d="M600 320 L600 600" stroke="#f3d9ad" stroke-width="8" stroke-dasharray="26 34"/>
+  <!-- rear-view mirror with the Rhône and the setting sun -->
+  <rect x="590" y="0" width="20" height="74" fill="#1b1512"/>
+  <rect x="380" y="60" width="440" height="170" rx="48" fill="#1b1512"/>
+  <g clip-path="url(#m7)">
+    <rect x="390" y="70" width="420" height="150" fill="#f6d7a4"/>
+    <circle cx="520" cy="150" r="34" fill="#ff4a1c"/>
+    <path d="M390 170 C480 140 560 150 640 140 C720 130 780 150 810 144 V220 H390Z" fill="#d8b37c"/>
+    <path d="M390 192 C520 180 680 186 810 180 V220 H390Z" fill="#4a7a8c"/>
+    <g stroke="#f6d7a4" stroke-width="2"><path d="M460 204 h40"/><path d="M620 200 h60"/></g>
+  </g>
+  <!-- windshield frame and dashboard -->
+  <path d="M0 0 H1200 V600 H0Z M60 30 Q600 0 1140 30 L1170 440 Q600 400 30 440Z" fill="#1b1512" fill-rule="evenodd"/>
+  <path d="M0 440 Q600 395 1200 440 V600 H0Z" fill="#1b1512"/>
+  <!-- passenger seat with the straw hat -->
+  <path d="M760 600 Q770 500 860 490 H1060 Q1140 500 1150 600Z" fill="#2c211b"/>
+  <ellipse cx="950" cy="548" rx="130" ry="30" fill="#e9c98a"/>
+  <path d="M866 548 Q874 486 950 482 Q1026 486 1034 548Z" fill="#f0d59d"/>
+  <path d="M869 533 Q950 548 1031 533 L1034 548 Q950 562 866 548Z" fill="#ff4a1c"/>
+</svg>

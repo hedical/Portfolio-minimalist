@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" role="img" aria-label="Un bureau la nuit : sous une lampe, une thèse de mille pages reste seule, tandis que derrière la porte entrouverte des collègues discutent dans la lumière">
+  <rect width="1200" height="600" fill="#2a201a"/>
+  <!-- door ajar on the right, light and people beyond -->
+  <rect x="820" y="80" width="300" height="440" fill="#f3d9ad"/>
+  <path d="M820 80 L900 100 V500 L820 520Z" fill="#1b1512"/>
+  <g fill="#c8502c"><circle cx="980" cy="250" r="22"/><path d="M956 276 h48 l10 120 h-68z"/><circle cx="1060" cy="262" r="20"/><path d="M1038 286 h44 l8 110 h-60z"/></g>
+  <path d="M1006 232 q20 -30 40 -4" fill="none" stroke="#ff4a1c" stroke-width="5" stroke-linecap="round"/>
+  <path d="M1010 214 q30 -40 52 0" fill="none" stroke="#ff4a1c" stroke-width="5" stroke-linecap="round" opacity=".6"/>
+  <path d="M820 520 L1120 520 L1200 600 H740Z" fill="#f3d9ad" opacity=".35"/>
+  <!-- desk -->
+  <rect x="80" y="400" width="620" height="26" fill="#14100d"/>
+  <rect x="110" y="426" width="20" height="174" fill="#14100d"/><rect x="650" y="426" width="20" height="174" fill="#14100d"/>
+  <!-- lamp -->
+  <path d="M200 400 h80 l-10 -14 h-60z" fill="#14100d"/>
+  <path d="M240 386 L300 250" stroke="#14100d" stroke-width="10"/>
+  <path d="M270 230 l90 40 l-30 40 l-80 -50z" fill="#14100d"/>
+  <path d="M330 300 L250 400 H560 L380 290Z" fill="#f3d9ad" opacity=".28"/>
+  <!-- the thesis: a tall stack of paper -->
+  <g>
+    <rect x="380" y="250" width="170" height="150" fill="#fbeedb"/>
+    <g stroke="#d8b37c" stroke-width="3"><path d="M380 262 h170"/><path d="M380 276 h170"/><path d="M380 290 h170"/><path d="M380 304 h170"/><path d="M380 318 h170"/><path d="M380 332 h170"/><path d="M380 346 h170"/><path d="M380 360 h170"/><path d="M380 374 h170"/><path d="M380 388 h170"/></g>
+    <rect x="372" y="238" width="186" height="14" fill="#ff4a1c"/>
+  </g>
+  <!-- cold cup of coffee -->
+  <path d="M590 372 h40 l-4 28 h-32z" fill="#fbeedb"/><path d="M630 378 q14 2 10 14 q-4 6 -12 4" fill="none" stroke="#fbeedb" stroke-width="5"/>
+</svg>
