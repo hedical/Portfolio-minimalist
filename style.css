@@ -68,6 +68,9 @@ nav .wrap{display:flex;align-items:center;gap:8px 20px;flex-wrap:wrap;padding:10
 .today .cols div{border-top:2px solid var(--acc);padding-top:14px}
 .today small{display:block;margin-top:28px;font-size:13px;opacity:.75}
 .today .sub{border-color:var(--bg)}
+.today .tribune{margin-top:16px;font-weight:600}
+.today .tribune a{color:var(--acc);text-decoration:none}
+.today .tribune a:hover{text-decoration:underline}
 #proskills{grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));margin-top:24px}
 .today .tags span{background:color-mix(in srgb,var(--bg) 12%,var(--ink))}
 
