@@ -61,6 +61,7 @@ nav a[aria-current=page],nav a[aria-current=true]{color:var(--acc-ink)}
 .prose .callout .ic{font-size:1.3em;line-height:1.4}
 .prose .callout p+p{margin-top:.5em}
 .prose .callout.example{background:var(--chip);border-left:3px solid var(--ink);border-radius:0 8px 8px 0}
+.prose figure a{display:block;cursor:zoom-in}
 .prose figcaption{font:400 14px/1.45 "Instrument Sans",sans-serif;color:var(--mute);margin-top:8px}
 .prose .bookmark{display:flex;flex-direction:column;gap:2px;padding:12px 16px;border:1px solid var(--line);border-radius:8px;text-decoration:none;font:400 14px/1.4 "Instrument Sans",sans-serif;color:var(--ink)}
 .prose .bookmark:hover{border-color:var(--acc)}
