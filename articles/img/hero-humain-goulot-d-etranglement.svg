@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" role="img" aria-label="Six agents travaillent en parallèle et envoient tous leurs demandes vers une seule personne assise à son bureau ; sous ses écrans, un bandeau tactile clignote en vermillon">
+  <defs>
+    <linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a201a"/><stop offset="1" stop-color="#1b1512"/></linearGradient>
+    <g id="agent">
+      <rect x="-46" y="-34" width="92" height="68" rx="14" fill="#3a2b22"/>
+      <rect x="-34" y="-22" width="68" height="34" rx="6" fill="#4a7a8c"/>
+      <circle cx="-14" cy="-5" r="6" fill="#cfe0e4"/><circle cx="14" cy="-5" r="6" fill="#cfe0e4"/>
+      <rect x="-20" y="18" width="40" height="6" rx="3" fill="#8f8780"/>
+    </g>
+  </defs>
+  <rect width="1200" height="600" fill="url(#sk)"/>
+  <!-- six agents on the left, working in parallel -->
+  <use href="#agent" transform="translate(110 90)"/><use href="#agent" transform="translate(250 70)"/>
+  <use href="#agent" transform="translate(110 230)"/><use href="#agent" transform="translate(250 210)"/>
+  <use href="#agent" transform="translate(110 370)"/><use href="#agent" transform="translate(250 350)"/>
+  <!-- their requests converging into one narrow neck -->
+  <g fill="none" stroke="#e9c98a" stroke-width="3" stroke-dasharray="3 9" stroke-linecap="round">
+    <path d="M156 90 C420 110 560 250 640 300"/><path d="M296 70 C470 90 580 240 640 300"/>
+    <path d="M156 230 C420 230 560 280 640 300"/><path d="M296 210 C460 220 580 270 640 300"/>
+    <path d="M156 370 C420 360 560 320 640 300"/><path d="M296 350 C460 340 580 320 640 300"/>
+  </g>
+  <!-- small cards travelling along: questions waiting -->
+  <g fill="#fbeedb"><rect x="420" y="128" width="26" height="18" rx="3"/><rect x="470" y="232" width="26" height="18" rx="3"/><rect x="430" y="335" width="26" height="18" rx="3"/><rect x="540" y="200" width="26" height="18" rx="3"/><rect x="560" y="300" width="26" height="18" rx="3"/></g>
+  <!-- the neck: a funnel -->
+  <path d="M600 230 L700 290 L700 310 L600 370Z" fill="#ff4a1c" opacity=".25"/>
+  <!-- the human at the desk, the only way through -->
+  <g>
+    <rect x="720" y="190" width="300" height="160" rx="8" fill="#0f0b09" stroke="#3a2b22" stroke-width="6"/>
+    <rect x="736" y="206" width="268" height="128" fill="#2c3e44"/>
+    <g fill="#4a7a8c"><rect x="752" y="222" width="110" height="10"/><rect x="752" y="242" width="160" height="10"/><rect x="752" y="262" width="90" height="10"/><rect x="752" y="282" width="140" height="10"/></g>
+    <rect x="860" y="350" width="20" height="40" fill="#0f0b09"/>
+    <!-- the strip screen under the monitors, blinking -->
+    <rect x="730" y="400" width="280" height="40" rx="6" fill="#0f0b09" stroke="#3a2b22" stroke-width="4"/>
+    <rect x="742" y="410" width="80" height="20" rx="3" fill="#ff4a1c"/>
+    <rect x="832" y="410" width="80" height="20" rx="3" fill="#ff4a1c" opacity=".55"/>
+    <rect x="922" y="410" width="76" height="20" rx="3" fill="#3a2b22"/>
+    <rect x="690" y="450" width="380" height="16" fill="#8a6f55"/>
+    <rect x="710" y="466" width="14" height="134" fill="#5c4733"/><rect x="1036" y="466" width="14" height="134" fill="#5c4733"/>
+    <!-- the person, from behind -->
+    <circle cx="880" cy="500" r="34" fill="#0b0807"/>
+    <path d="M824 600 Q826 540 880 534 Q934 540 936 600Z" fill="#0b0807"/>
+  </g>
+  <!-- glow of the blinking strip -->
+  <ellipse cx="782" cy="420" rx="70" ry="30" fill="#ff4a1c" opacity=".15"/>
+</svg>

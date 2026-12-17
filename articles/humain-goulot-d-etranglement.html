@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="fr" data-l="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>L’humain est devenu le goulot d’étranglement</title>
+<meta name="claude:search" content="Article de blog en français : L’humain est devenu le goulot d’étranglement. Page de lecture avec sommaire, temps de lecture, thème et articles liés, en noir et blanc avec un accent vermillon.">
+<meta name="description" content="Lancer un agent ne coûte presque plus rien. Le suivre, si. Au-delà de quatre agents en parallèle, ce n’est plus la machine qui ralentit le travail : c’est moi, ma capacité à…">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Sofia+Sans+Condensed:wght@800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="reader.css">
+</head>
+<body>
+<div class="progress" id="progress"></div>
+<nav>
+  <div class="wrap">
+    <a class="logo" href="../index.html">H<b>C</b></a>
+    <div class="links">
+      <a href="../index.html#today"><span class="fr">Aujourd'hui</span><span class="en">Today</span></a>
+      <a href="../index.html#projects"><span class="fr">Projets</span><span class="en">Projects</span></a>
+      <a href="index.html" aria-current="false">Articles</a>
+      <a href="../index.html#path"><span class="fr">Parcours</span><span class="en">Background</span></a>
+    </div>
+    <button class="lang" id="lang" type="button" aria-label="Switch to English / Passer en français"><span class="fr">EN</span><span class="en">FR</span></button>
+  </div>
+</nav>
+<header class="band ahead">
+  <div class="wrap">
+    <a class="back" href="index.html">← <span class="fr">Tous les articles</span><span class="en">All articles</span></a>
+    <a class="theme" href="index.html#ia"><span class="fr">IA et métiers de l'expertise</span><span class="en">AI and expert trades</span></a>
+    <h1>L’humain est devenu le goulot d’étranglement</h1>
+    <p class="subtitle"><span class="fr">Un an d’expériences pour sortir de la conversation et piloter plusieurs agents sans perdre le fil</span><span class="en">A year of experiments to get out of the chat window and run several agents without losing the thread</span></p>
+    <p class="meta"><span class="fr">décembre 2026</span><span class="en">December 2026</span> · <span class="fr">8 min de lecture</span><span class="en">8 min read</span> · <span class="tagrow"><span>intelligence artificielle</span><span>agents</span><span>organisation</span></span></p>
+    <p class="en note">This article is in French.</p>
+  </div>
+</header>
+<figure class="herofig"><img src="img/hero-humain-goulot-d-etranglement.svg" alt=""></figure>
+<main class="band reader">
+  <div class="wrap rgrid">
+    <article class="prose">
+<p class="lede">Lancer un agent ne coûte presque plus rien. Le suivre, si. Au-delà de quatre agents en parallèle, ce n’est plus la machine qui ralentit le travail : c’est moi, ma capacité à savoir qui attend quoi, à relire et à trancher au bon moment. Depuis un an, je multiplie les expériences pour réduire ce coût d’interaction. Voici ce que j’ai essayé, ce qui a réellement changé mon quotidien, ce qui n’a pas marché, et ce que j’en retiens.</p>
+<h2 id="le-vrai-goulot-la-boucle-de-retour">Le vrai goulot : la boucle de retour</h2>
+<p>La question n’est plus de savoir si les agents savent produire. Elle se situe dans la boucle de retour. Tôt ou tard, chaque agent revient vers moi : une question, une validation, un arbitrage entre deux options. Avec un ou deux agents, cela se gère. À partir de quatre, je perds le fil. Je réponds trop vite, je réponds dans la mauvaise conversation, ou je laisse un agent attendre une heure pour une décision qui m’aurait pris dix secondes.</p>
+<p>Tous les métiers ne sont pas égaux face à ce problème. Un développeur peut automatiser une longue chaîne : l’agent code, teste, vérifie, corrige. Quand il annonce que c’est terminé, le résultat est déjà proche d’une version finale. Sur un document, sur un prototype qui doit passer la validation du métier, ou sur un texte stratégique où chaque mot a son importance, « terminé » veut seulement dire « prêt à être relu ». La vérification ne s’automatise pas : elle revient à l’humain. C’est donc précisément là que l’interaction doit être la plus fluide.</p>
+<h2 id="hedia-un-seul-point-d-entrée-plutôt-que-des-dizaines-de-conv">Hedia : un seul point d’entrée plutôt que des dizaines de conversations</h2>
+<p>Mon point de départ est un postulat : piloter son travail à travers de multiples conversations n’est pas pratique. C’est comme un chantier en lots séparés. Chaque lot avance, mais personne n’a la vue d’ensemble, et c’est toujours à moi de faire la synthèse. Je voulais l’inverse : un point d’entrée unique et une vue globale, pour garder un regard stratégique et haut niveau sur mes sujets.</p>
+<p>La première version de Hedia est née dans Notion. Un tableau de bord en Kanban, où chaque carte est une mission confiée de bout en bout, que je peux planifier. Chaque matin, un agent prépare ma journée et ajoute des cartes en fonction de ce qu’il a identifié. Je ne démarre plus devant une page blanche, mais devant une file de travail déjà triée.</p>
+<figure><a href="img/humain-goulot-d-etranglement-1.jpg" title="Agrandir"><img src="img/humain-goulot-d-etranglement-1.jpg" alt="Le tableau Hedia dans Notion : une colonne par étape, de « À trier » à « Préparé — à relire » (titres et projets anonymisés)." loading="lazy"></a><figcaption>Le tableau Hedia dans Notion : une colonne par étape, de « À trier » à « Préparé — à relire » (titres et projets anonymisés).</figcaption></figure>
+<p>J’ai vite compris la limite : un tableau qui ne voit pas mes ressources reste une liste de tâches. Pour être pertinent, il devait devenir intelligent, accéder à mes notes, mes fichiers et mes échanges, et faire le lien avec mes projets et mes interlocuteurs. La version actuelle joue ce rôle de second cerveau. Elle apprend aussi de ce que je ne fais pas : quand j’ignore une de ses propositions, Hedia le consigne, puis me suggère d’ajuster son comportement. L’absence de réponse devient un signal.</p>
+<p>Tout n’est pas réglé pour autant. Hedia capte bien ce qu’il y a à faire, mais l’exécution n’est pas toujours alignée avec mes décisions, et la relecture reste le poste le plus lourd. Surtout, tant que je dois retourner dans Notion pour lancer une mission ou voir où elle en est, le flux reste coupé en deux. C’est ce qui m’a poussé à regarder ailleurs : du côté de l’écran, puis de la décision elle-même.</p>
+<h2 id="l-écran-sous-l-écran-ce-qui-m-a-le-plus-aidé-au-quotidien">L’écran sous l’écran : ce qui m’a le plus aidé au quotidien</h2>
+<p>Paradoxalement, l’amélioration la plus efficace à ce jour n’est pas logicielle : elle est physique. Sous mes écrans principaux, j’ai installé un Corsair Xeneon Edge, un écran tactile en bandeau. Il affiche les « tours » entre mes agents et moi. Quand une conversation attend mon intervention, un élément clignote avec son nom. Je clique, à la souris ou du doigt, la conversation Claude s’ouvre, je débloque l’agent et je reviens à ce que je faisais.</p>
+<p>Pourquoi cela fonctionne-t-il aussi bien ? Parce que je ne vais plus chercher l’agent qui m’attend : l’information vient à moi, en vision périphérique, sans voler de place sur mes écrans de travail. Le coût de la question « est-ce que quelqu’un m’attend ? » tombe à zéro.</p>
+<figure><a href="img/humain-goulot-d-etranglement-2.jpg" title="Agrandir"><img src="img/humain-goulot-d-etranglement-2.jpg" alt="Le poste de travail : l’écran tactile en bandeau, sous les écrans principaux, affiche en continu les agents qui attendent une réponse." loading="lazy"></a><figcaption>Le poste de travail : l’écran tactile en bandeau, sous les écrans principaux, affiche en continu les agents qui attendent une réponse.</figcaption></figure>
+<p>J’ai ensuite fait en sorte que cet écran reprenne à la fois mes sessions Claude et ChatGPT. Un processus partiel n’a pas de valeur : si la moitié des agents n’y figure pas, je recommence à tout vérifier à la main. Puis j’ai enrichi l’affichage : ce qui est à moi, ce qui est en cours, depuis combien de temps chaque agent attend, et la question en attente elle-même.</p>
+<figure><a href="img/humain-goulot-d-etranglement-3.png" title="Agrandir"><img src="img/humain-goulot-d-etranglement-3.png" alt="L’affichage de l’écran tactile : ce qui m’attend, ce qui tourne, et la question en attente avec ses options et la recommandation de l’agent." loading="lazy"></a><figcaption>L’affichage de l’écran tactile : ce qui m’attend, ce qui tourne, et la question en attente avec ses options et la recommandation de l’agent.</figcaption></figure>
+<h2 id="le-decision-hub-décider-vite-avec-le-bon-contexte">Le Decision Hub : décider vite, avec le bon contexte</h2>
+<p>Cette étape vient de longues discussions avec mon ami Jonathan, qui explore les mêmes sujets avec un œil de développeur pur et dur. Son approche consiste à centraliser sur un écran toutes les décisions à prendre, en y ajoutant les éléments de contexte qui permettent de trancher plus vite. En développement, les critères reviennent souvent : la proposition de l’agent améliore-t-elle la robustesse, la vélocité, réduit-elle le risque ? Il en a fait de petits visuels d’aide à la décision qui contextualisent chaque option. Chaque décision est historisée, et cet historique sert, une fois par semaine, à améliorer le système.</p>
+<p>Vous me connaissez : j’ai immédiatement tenté de reproduire quelque chose. C’est devenu mon « Decision Hub », auquel j’ai ajouté la vue de mes tâches et du Kanban Hedia. Chaque décision potentielle arrive avec ses indications, et le hub produit un schéma explicatif quand cela aide à choisir.</p>
+<figure><a href="img/humain-goulot-d-etranglement-4.jpg" title="Agrandir"><img src="img/humain-goulot-d-etranglement-4.jpg" alt="Le Decision Hub dans le navigateur : à gauche les sessions qui m’attendent, au centre le compte rendu de l’agent, à droite toutes les sessions actives (contenus anonymisés)." loading="lazy"></a><figcaption>Le Decision Hub dans le navigateur : à gauche les sessions qui m’attendent, au centre le compte rendu de l’agent, à droite toutes les sessions actives (contenus anonymisés).</figcaption></figure>
+<p>L’exemple du devis résume l’idée. L’agent ne demande pas seulement « quel devis veux-tu retenir ? ». Il signale que le devis B paraît le moins cher mais laisse la dépose en option, il recommande le devis A en chiffrant l’écart avec les deux autres, et sur l’écran tactile il me laisse trois gestes : accepter la recommandation, répondre dans la session, ou ignorer. Mon rôle change de nature : je ne reconstitue plus le contexte, je valide ou je corrige.</p>
+<p>Chaque réponse est enregistrée avec la recommandation qui l’accompagnait. Le hub mesure ainsi, projet par projet, à quel point je suis ses recommandations, et quand je réponds toujours de la même façon à une même question, il propose d’en faire une règle qui répondra à ma place, avec un délai pour annuler.</p>
+<figure><a href="img/humain-goulot-d-etranglement-5.jpg" title="Agrandir"><img src="img/humain-goulot-d-etranglement-5.jpg" alt="L’onglet Apprentissage : les décisions deviennent des règles, et le taux de recommandations suivies est suivi par projet sur trente jours (noms de projets anonymisés)." loading="lazy"></a><figcaption>L’onglet Apprentissage : les décisions deviennent des règles, et le taux de recommandations suivies est suivi par projet sur trente jours (noms de projets anonymisés).</figcaption></figure>
+<p>Jonathan m’a aussi parlé d’un ancien développeur de Meta qui utilise Lavish pour relire des documents directement dans ce type d’interface. Le principe : l’agent produit une page où chaque élément est cliquable, on l’annote, et les remarques repartent vers l’agent. Je n’ai pas encore testé cette piste. Elle me ferait sans doute sortir entièrement de Claude et de ChatGPT pour la relecture, et c’est justement la pièce qui manque pour les livrables métier évoqués plus haut.</p>
+<h2 id="la-voix-de-l-inutile-à-l-indispensable">La voix : de l’inutile à l’indispensable</h2>
+<p>Il y a un an, la voix était une interface que je n’utilisais absolument pas. Aujourd’hui, c’est tout autre chose, et chaque usage répond à une situation précise.</p>
+<ul><li><b>En télétravail,</b> je fais mes revues de slides au dictaphone : je commente en faisant défiler, ce qui est bien plus naturel que de taper chaque remarque.</li><li><b>En réunion,</b> le dictaphone sert quand il faut prototyper rapidement, ou quand une information se trouve sur mon PC alors que la personne qui la demande n’est pas devant. Le délai entre la demande et les éléments nécessaires à la décision se réduit nettement.</li><li><b>En voiture,</b> le mode vocal Live me sert de briefing avant une réunion : Claude vérifie mes mails, les derniers éléments de Hedia et les autres données accessibles, pour que j’arrive avec le bon niveau d’information.</li><li><b>Le lundi matin,</b> je développe une revue orale des améliorations proposées par Hedia, sous forme de réunion en live, inspirée d’une vidéo de BenjaminCode. L’objectif : éviter la lourdeur d’un long rapport à lire pour passer en revue toute la semaine.</li></ul>
+<h2 id="les-gestes-la-piste-qui-n-a-pas-encore-marché">Les gestes : la piste qui n’a pas (encore) marché</h2>
+<p>J’ai même tenté de piloter mes fenêtres de travail avec les mains, pour déplacer certains éléments. Ce n’est pas très efficace pour le moment, et surtout, cela ne touche pas réellement mon interaction avec les agents. La leçon est utile : une interface n’a de valeur que si elle réduit le coût d’une décision. Déplacer une fenêtre n’en est pas une.</p>
+<h2 id="ce-dont-je-suis-convaincu">Ce dont je suis convaincu</h2>
+<p>Il faut sortir des conversations. Même le nouveau mode projet de Claude, qui propose une fenêtre unique depuis laquelle on lance des sous-agents, reste difficile à gérer dans la durée. Lancer une demande est facile ; retrouver une information ne l’est pas. On finit toujours par la redemander, ou par chercher pendant un certain temps :</p>
+<blockquote><p>« Où est cet artefact que j’avais fait sur le sujet… ? » « Quel mot avais-je mis dans le titre de cette conversation ? »</p></blockquote>
+<p>Ce n’est pas logique. Ce n’est pas à nous de nous adapter au rangement de l’outil : les éléments doivent se ranger d’eux-mêmes selon notre organisation de travail, qu’il s’agisse d’un Kanban, d’un tableau de bord ou d’autre chose, pour que l’on puisse suivre.</p>
+<p>Ma seconde conviction porte sur le rythme. Il faut planifier plusieurs tâches le matin, puis passer sa journée à prendre rapidement des décisions. Le travail par à-coups, où l’on lance, attend, oublie puis revient, n’a rien d’efficient. Il faut en sortir à tout prix.</p>
+<aside class="callout"><span class="ic" aria-hidden="true">→</span><div><p><b>Trois principes que je retiens</b></p><p><b>1. Un seul point d’entrée,</b> rangé selon mon organisation de travail et non selon celle de l’outil.</p><p><b>2. Un signal qui vient à moi,</b> plutôt qu’une liste de conversations que je dois aller consulter.</p><p><b>3. Des décisions servies avec leur contexte,</b> et historisées pour que le système apprenne de mes choix.</p></div></aside>
+<p>La suite logique est de fermer la boucle : lancer et suivre les missions directement depuis le hub, Notion restant le lieu de stockage, et tester une relecture de documents à la manière de Lavish pour les livrables métier. L’enjeu n’est plus de faire travailler l’IA plus vite. Il est de rester un bon décideur quand plusieurs agents nous attendent en même temps.</p>
+    </article>
+    <aside class="toc"><b><span class="fr">Sommaire</span><span class="en">Contents</span></b><a class="l2" href="#le-vrai-goulot-la-boucle-de-retour">Le vrai goulot : la boucle de retour</a><a class="l2" href="#hedia-un-seul-point-d-entrée-plutôt-que-des-dizaines-de-conv">Hedia : un seul point d’entrée plutôt que des dizaines de conversations</a><a class="l2" href="#l-écran-sous-l-écran-ce-qui-m-a-le-plus-aidé-au-quotidien">L’écran sous l’écran : ce qui m’a le plus aidé au quotidien</a><a class="l2" href="#le-decision-hub-décider-vite-avec-le-bon-contexte">Le Decision Hub : décider vite, avec le bon contexte</a><a class="l2" href="#la-voix-de-l-inutile-à-l-indispensable">La voix : de l’inutile à l’indispensable</a><a class="l2" href="#les-gestes-la-piste-qui-n-a-pas-encore-marché">Les gestes : la piste qui n’a pas (encore) marché</a><a class="l2" href="#ce-dont-je-suis-convaincu">Ce dont je suis convaincu</a></aside>
+  </div>
+</main>
+<section class="band related">
+  <div class="wrap">
+    <div class="pn">
+      <a href="quand-chacun-peut-tout-construire.html"><small><span class="fr">Précédent</span><span class="en">Previous</span></small>Quand chacun peut tout construire, qu&#x27;est-ce qui fait encore notre valeur ?</a>
+      <a class="next" href="real-time-data-capture.html"><small><span class="fr">Suivant</span><span class="en">Next</span></small>Real time data capture on site</a>
+    </div>
+    <h2><span class="fr">Dans le même thème</span><span class="en">Same theme</span></h2>
+    <div class="alist"><a href="louer-l-intelligence.html"><b>Louer l&#x27;intelligence, posséder le harnais</b><span><span class="fr">octobre 2026</span><span class="en">October 2026</span> · 13 min</span></a><a href="quand-chacun-peut-tout-construire.html"><b>Quand chacun peut tout construire, qu&#x27;est-ce qui fait encore notre valeur ?</b><span><span class="fr">décembre 2026</span><span class="en">December 2026</span> · 9 min</span></a></div>
+  </div>
+</section>
+<footer class="band">
+  <div class="wrap"><span>Hedi Calabrese</span><span><a href="https://github.com/hedical">GitHub</a> · <a href="https://www.linkedin.com/in/h%C3%A9di-calabrese/">LinkedIn</a></span></div>
+</footer>
+<script src="reader.js"></script>
+</body>
+</html>
